@@ -1,0 +1,2847 @@
+[33mf9ca2724[m[33m ([m[1;36mHEAD -> [m[1;32mmain[m[33m, [m[1;32mbackup-main[m[33m)[m Made DuckDuckGo default search engine + fixes
+[33m628c6550[m Fixes + Updated ads
+[33mc76ef4ca[m No longer breaks code when removing ads
+[33m2619f5fe[m Fix ad-free branch #1128
+[33mf9a86d63[m Update ads.yml
+[33ma8107c7d[m fix ads?
+[33m1fa3a2e8[m Update ads.yml
+[33m76a9b3ba[m Merge pull request #1114 from UseInterstellar/dependabot/npm_and_yarn/mime-4.1.0
+[33m730ecbfb[m Migrated biome + formatted
+[33mcf92e2f4[m Fixed broken icons
+[33mbcdd14ef[m Bump mime from 4.0.7 to 4.1.0
+[33m37ac3697[m Update README.md
+[33mbfd2ee15[m Merge pull request #1086 from UseInterstellar/dependabot/npm_and_yarn/biomejs/biome-2.1.1
+[33m576e727d[m Merge pull request #1087 from UseInterstellar/dependabot/npm_and_yarn/dotenv-17.2.0
+[33m6c40ffc0[m Bump dotenv from 16.5.0 to 17.2.0
+[33mb5315314[m Bump @biomejs/biome from 1.9.4 to 2.1.1
+[33mafa56ab8[m Merge pull request #1049 from UseInterstellar/dependabot/npm_and_yarn/dotenv-16.5.0
+[33m80c5c8be[m format
+[33m87b8890f[m update routes + add back ads 4 months later
+[33mbf4702e5[m Bump dotenv from 16.4.7 to 16.5.0
+[33m7bd024ef[m Merge pull request #1039 from frenchfrysays3/main
+[33mfa639133[m Merge pull request #1048 from UseInterstellar/dependabot/npm_and_yarn/mime-4.0.7
+[33m2e9131dd[m Bump mime from 4.0.6 to 4.0.7
+[33m1a6b6d20[m Update bug-report.md
+[33mc1d757a2[m Update SECURITY.md
+[33mdcbe1a3b[m Update robots.txt
+[33m09cd8c0f[m Merge pull request #1022 from Zzza38/main
+[33m016eae34[m Update index.js
+[33m4a035ae6[m Merge branch 'main' of https://github.com/Zzza38/Interstellar
+[33m6bbc9c94[m Added a save data manager to the settings page, exports both cookies and localStorage.
+[33m3418134f[m Merge pull request #998 from supaub/main
+[33m9cf4af4c[m Update g.min.json
+[33m35ba2325[m Update g.json
+[33m52a2444c[m Update g.min.json
+[33me494eb62[m Update g.json
+[33m728d8038[m Make delay 2 seconds
+[33mc6571b96[m Update index.js
+[33m80159929[m Merge pull request #989 from VillainsRule/fix-youtube
+[33m6afaf142[m Merge pull request #988 from VillainsRule/people-cannot-read
+[33mb8fda0f8[m Merge pull request #987 from VillainsRule/main
+[33m8407c6a9[m improve youtube support
+[33m2fa4e012[m add extra info on codespaces readme
+[33m8e41496c[m fix: potential cloaking fix
+[33m424420e5[m Merge pull request #986 from VillainsRule/fix-koyeb-lockfile
+[33m250053ee[m Merge pull request #985 from VillainsRule/main
+[33m9434189b[m update pnpm lockfile
+[33mb9ea9ac8[m fix: tab titles can be nothing, making tabs unclickable
+[33meeb0c029[m Merge pull request #978 from VillainsRule/main
+[33m4e94ba9d[m Update Eaglercraft 1.5/1.8 & Add 1.8 WASM
+[33me4d9ccaf[m Merge pull request #977 from VillainsRule/main
+[33m6233042b[m Fix crossorigin iframes
+[33m636852bf[m Merge pull request #970 from UseInterstellar/snyk-upgrade-a47de746324d929af6414c701cf99c5f
+[33m237bcab2[m fix: upgrade express from 4.21.1 to 4.21.2
+[33m22be10b3[m Removed Ads Temporarily
+[33m37bfec43[m Merge pull request #958 from UseInterstellar/dependabot/npm_and_yarn/mime-4.0.6
+[33m8fde8104[m Merge pull request #966 from UseInterstellar/dependabot/npm_and_yarn/chalk-5.4.1
+[33mcfe6098a[m Bump chalk from 5.3.0 to 5.4.1
+[33md74cffa0[m Bump mime from 4.0.4 to 4.0.6
+[33mab6caf96[m Formatted
+[33m16fcb1f0[m Remove ads from adsense domains
+[33maee653f7[m Added /play.html route
+[33m51b66910[m Merge pull request #951 from UseInterstellar/xbubbo-patch-1
+[33m7a6dabd8[m Update robots.txt
+[33maaac892c[m Update robots.txt
+[33m1f612bbb[m Merge pull request #945 from UseInterstellar/snyk-upgrade-4cbc950520d53518dcdd05d51c88d4e4
+[33m89ce40c8[m fix: upgrade express from 4.21.0 to 4.21.1
+[33mdf74526d[m Merge pull request #937 from UseInterstellar/dependabot/npm_and_yarn/express-4.21.2
+[33m918489ed[m Bump express from 4.21.1 to 4.21.2
+[33m9064efda[m Merge pull request #931 from UseInterstellar/dependabot/npm_and_yarn/dotenv-16.4.7
+[33m8d0d76c4[m Bump dotenv from 16.4.5 to 16.4.7
+[33m9bda410a[m 5.2.6 - Removed ads
+[33m13e7e8c9[m 5.2.6 - Remove flagged terms
+[33mdbb8c584[m Blockers - 0 | Interstellar - 2
+[33m3d829085[m Remove TOS & Privacy Policy (Unused)
+[33m7b59503f[m Blockers - 0 | Interstellar - 1
+[33m90c67154[m Merge pull request #884 from UseInterstellar/dependabot/npm_and_yarn/biomejs/biome-1.9.4
+[33m20ff2872[m Bump @biomejs/biome from 1.9.3 to 1.9.4
+[33m4cd0bbb4[m V5.2.6 - Fix Ads (again)
+[33m3cb980c1[m Merge pull request #875 from UseInterstellar/dependabot/npm_and_yarn/cookie-parser-1.4.7
+[33m01638aa5[m V5.2.6 - Fix Ads
+[33mf808c199[m Bump cookie-parser from 1.4.6 to 1.4.7
+[33m75197468[m Merge pull request #874 from UseInterstellar/dependabot/npm_and_yarn/express-4.21.1
+[33mcafa159b[m Bump express from 4.21.0 to 4.21.1
+[33m611a2c49[m V5.2.6 - Properly remove ads
+[33mec652dc8[m V5.2.6 - Properly remove ads
+[33m30bb6bdc[m V5.2.6 - Added ads back
+[33m5accdb97[m Fix ad-free branch
+[33m8c61509a[m V5.2.6 - Fix Local Games
+[33mf2d35368[m Fix ad-free branch
+[33m926d6ae5[m V5.2.6 - Remove flagged terms, Remove Tools Page, Obfuscate
+[33m1648b0b1[m V5.2.5 - Remove Flagged Terms
+[33m5942d99c[m V5.2.5 - Update Routes
+[33mec6b7b5c[m V5.2.5 - Fix #869
+[33m2dc8e684[m Merge pull request #868 from UseInterstellar/dependabot/npm_and_yarn/biomejs/biome-1.9.3
+[33mb5850bf7[m V5.2.5 - Remove Flagged Terms
+[33macdbfc7a[m Bump @biomejs/biome from 1.9.2 to 1.9.3
+[33m745e3388[m V5.2.5 - Update Routes
+[33mc6a0ebdf[m v5.2.4 - Added 3 games from #852 and updated dependencies
+[33m9eff9d72[m Merge pull request #845 from UseInterstellar/dependabot/npm_and_yarn/biomejs/biome-1.9.0
+[33mdf469403[m Merge pull request #846 from UseInterstellar/dependabot/npm_and_yarn/express-4.21.0
+[33m71ce01d5[m Bump express from 4.20.0 to 4.21.0
+[33mbde8d680[m Bump @biomejs/biome from 1.8.3 to 1.9.0
+[33meafc6679[m Create ads.yml
+[33mc63ce69a[m Delete .github/workflows/ads.yml
+[33m33f39fab[m Merge pull request #843 from UseInterstellar/dependabot/npm_and_yarn/npm_and_yarn-bef8bfef7f
+[33me5e659cc[m Bump the npm_and_yarn group with 4 updates
+[33mb2373041[m fix: upgrade & swap bare-server-node dependency
+[33m6f53f151[m fix: remove nsfw ads
+[33m7d8c3c47[m Merge pull request #838 from 3kho/main
+[33m84015322[m [job] Optimize image: static/favicon.png
+[33maf0f05e2[m [job] Optimize image: static/assets/media/icons/zombs-royale.webp
+[33m689f8c27[m [job] Optimize image: static/assets/media/icons/zombs-io.webp
+[33m697da123[m [job] Optimize image: static/assets/media/icons/zg.webp
+[33me8b7e38f[m [job] Optimize image: static/assets/media/icons/youtube.webp
+[33m4260196c[m [job] Optimize image: static/assets/media/icons/yohoho.webp
+[33m69d520d0[m [job] Optimize image: static/assets/media/icons/y8.webp
+[33m8cea5f42[m [job] Optimize image: static/assets/media/icons/wrassling.webp
+[33m63ce9c3d[m [job] Optimize image: static/assets/media/icons/wr.png
+[33mda641234[m [job] Optimize image: static/assets/media/icons/worldbox.webp
+[33m99a77cf6[m [job] Optimize image: static/assets/media/icons/wingsio.webp
+[33mfcc1e174[m [job] Optimize image: static/assets/media/icons/windows96.webp
+[33m2dec31ec[m [job] Optimize image: static/assets/media/icons/wiki.webp
+[33m0531c4a4[m [job] Optimize image: static/assets/media/icons/whatsapp.webp
+[33m99991267[m [job] Optimize image: static/assets/media/icons/webretro.webp
+[33me4c7999b[m [job] Optimize image: static/assets/media/icons/wattpad.webp
+[33m260869f9[m [job] Optimize image: static/assets/media/icons/w.webp
+[33mfa325817[m [job] Optimize image: static/assets/media/icons/vscode.webp
+[33mf317e32e[m [job] Optimize image: static/assets/media/icons/voxiom.webp
+[33m967b65b2[m [job] Optimize image: static/assets/media/icons/vex7.webp
+[33m4bf1bd7a[m [job] Optimize image: static/assets/media/icons/vex6.webp
+[33m11ea14a4[m [job] Optimize image: static/assets/media/icons/vex5.webp
+[33md2795eea[m [job] Optimize image: static/assets/media/icons/vex4.webp
+[33m52620e7f[m [job] Optimize image: static/assets/media/icons/vex3.webp
+[33ma671e297[m [job] Optimize image: static/assets/media/icons/vercel.webp
+[33mbb882c76[m [job] Optimize image: static/assets/media/icons/venge.webp
+[33mfb3b1a34[m [job] Optimize image: static/assets/media/icons/tyranio.webp
+[33me027b0f3[m [job] Optimize image: static/assets/media/icons/twitter.webp
+[33me3241bab[m [job] Optimize image: static/assets/media/icons/twitch.webp
+[33md6d8331a[m [job] Optimize image: static/assets/media/icons/twistedcookingmama.webp
+[33m29ddbece[m [job] Optimize image: static/assets/media/icons/tunnelrush2.webp
+[33m25c4802a[m [job] Optimize image: static/assets/media/icons/tunnelrush.webp
+[33ma267ce71[m [job] Optimize image: static/assets/media/icons/tumblr.webp
+[33m5a165dcc[m [job] Optimize image: static/assets/media/icons/tubejumpers.webp
+[33m8c6ee36b[m [job] Optimize image: static/assets/media/icons/tribalsio.webp
+[33mfadf7ef3[m [job] Optimize image: static/assets/media/icons/trex-run-3D.webp
+[33m52cb0fe2[m [job] Optimize image: static/assets/media/icons/trello.webp
+[33m2bf47da0[m [job] Optimize image: static/assets/media/icons/tpg.webp
+[33ma4144b91[m [job] Optimize image: static/assets/media/icons/tocalifeworld.webp
+[33m682419fb[m [job] Optimize image: static/assets/media/icons/tocakitchen2.webp
+[33me331ed7e[m [job] Optimize image: static/assets/media/icons/tocabocahairsalon4.webp
+[33mb8525f3e[m [job] Optimize image: static/assets/media/icons/tinyfishing.webp
+[33mda8a52c9[m [job] Optimize image: static/assets/media/icons/timeshooter2.webp
+[33me7412b1b[m [job] Optimize image: static/assets/media/icons/tiktok.webp
+[33m811378c4[m [job] Optimize image: static/assets/media/icons/thisissand.webp
+[33m9dad4564[m [job] Optimize image: static/assets/media/icons/thereisnogame.webp
+[33m15cad2b7[m [job] Optimize image: static/assets/media/icons/thelast-io.webp
+[33me1801991[m [job] Optimize image: static/assets/media/icons/theimpossiblequiz.webp
+[33m6e6511bd[m [job] Optimize image: static/assets/media/icons/the-simpsons-game.webp
+[33m7a95109b[m [job] Optimize image: static/assets/media/icons/territorialio.webp
+[33m399ef754[m [job] Optimize image: static/assets/media/icons/templeofboom.webp
+[33m84a9f833[m [job] Optimize image: static/assets/media/icons/temple-run-2.webp
+[33md269908b[m [job] Optimize image: static/assets/media/icons/telegram.webp
+[33m3091fc7a[m [job] Optimize image: static/assets/media/icons/tanuki.webp
+[33m537838ae[m [job] Optimize image: static/assets/media/icons/tamingio.webp
+[33mfe13c046[m [job] Optimize image: static/assets/media/icons/ta.webp
+[33m0af6a0ab[m [job] Optimize image: static/assets/media/icons/swordbattle.webp
+[33m32451db1[m [job] Optimize image: static/assets/media/icons/supplychainlogo.webp
+[33m592fd2d7[m [job] Optimize image: static/assets/media/icons/super-smash-bros-64.webp
+[33med82361e[m [job] Optimize image: static/assets/media/icons/sugarsugar.webp
+[33mcb74b6e0[m [job] Optimize image: static/assets/media/icons/stumble-guys.webp
+[33m9caf777f[m [job] Optimize image: static/assets/media/icons/stompedio.webp
+[33maa544875[m [job] Optimize image: static/assets/media/icons/stickmanhook.webp
+[33ma029e088[m [job] Optimize image: static/assets/media/icons/stickman-archero-fight.webp
+[33m45de9c2c[m [job] Optimize image: static/assets/media/icons/starblastio.webp
+[33m191f3d8c[m [job] Optimize image: static/assets/media/icons/stabfish.webp
+[33m5b58bd16[m [job] Optimize image: static/assets/media/icons/ssf1.webp
+[33m4d014b15[m [job] Optimize image: static/assets/media/icons/spotify.webp
+[33m1a21840f[m [job] Optimize image: static/assets/media/icons/spaceplan.webp
+[33m405ac7af[m [job] Optimize image: static/assets/media/icons/spacehey.png
+[33m22506daf[m [job] Optimize image: static/assets/media/icons/soundcloud.webp
+[33m04fb6cdd[m [job] Optimize image: static/assets/media/icons/solarsmash.webp
+[33m73b71ffe[m [job] Optimize image: static/assets/media/icons/snowrider3d.webp
+[33m09aae3ce[m [job] Optimize image: static/assets/media/icons/snowball.webp
+[33m5f6eb375[m [job] Optimize image: static/assets/media/icons/snorlax.webp
+[33m998e88b9[m [job] Optimize image: static/assets/media/icons/snap.webp
+[33md4ffe6b2[m [job] Optimize image: static/assets/media/icons/snake.webp
+[33me82f8075[m [job] Optimize image: static/assets/media/icons/smashkarts.webp
+[33m81217d48[m [job] Optimize image: static/assets/media/icons/sm64.webp
+[33m60bd636b[m [job] Optimize image: static/assets/media/icons/sm63.webp
+[33m716c84c7[m [job] Optimize image: static/assets/media/icons/slope.webp
+[33ma92d3f33[m [job] Optimize image: static/assets/media/icons/slither.webp
+[33m0e9836e1[m [job] Optimize image: static/assets/media/icons/skribblio.webp
+[33m75b8036a[m [job] Optimize image: static/assets/media/icons/shuttle.webp
+[33m80bcf6e1[m [job] Optimize image: static/assets/media/icons/showdown.webp
+[33m20e9169d[m [job] Optimize image: static/assets/media/icons/shell-shockers.webp
+[33m72c6827f[m [job] Optimize image: static/assets/media/icons/shapezio.webp
+[33m981eafcc[m [job] Optimize image: static/assets/media/icons/scratch.webp
+[33m7362a220[m [job] Optimize image: static/assets/media/icons/scratch-among-us.webp
+[33mb4a22989[m [job] Optimize image: static/assets/media/icons/sc.png
+[33mae1459f0[m [job] Optimize image: static/assets/media/icons/saulrun.webp
+[33m593199da[m [job] Optimize image: static/assets/media/icons/sandtrix.webp
+[33m541fef49[m [job] Optimize image: static/assets/media/icons/sandboxels.webp
+[33me4326266[m [job] Optimize image: static/assets/media/icons/sand.webp
+[33m12379474[m [job] Optimize image: static/assets/media/icons/run3.webp
+[33m67e3ac07[m [job] Optimize image: static/assets/media/icons/rs4.webp
+[33mc5a5bf3b[m [job] Optimize image: static/assets/media/icons/rs3.webp
+[33md02f8c10[m [job] Optimize image: static/assets/media/icons/rs2.webp
+[33me9b5c3a1[m [job] Optimize image: static/assets/media/icons/rooftopsnipers2.webp
+[33m2d039883[m [job] Optimize image: static/assets/media/icons/rooftop.webp
+[33mbc602e85[m [job] Optimize image: static/assets/media/icons/rocketpult.webp
+[33mccd6e9ac[m [job] Optimize image: static/assets/media/icons/rocketbotroyale.webp
+[33mf97e45fd[m [job] Optimize image: static/assets/media/icons/roblox.webp
+[33ma57b082f[m [job] Optimize image: static/assets/media/icons/riddle-school.webp
+[33mb97f8dab[m [job] Optimize image: static/assets/media/icons/retro.webp
+[33m8885c044[m [job] Optimize image: static/assets/media/icons/request.webp
+[33m27edf73c[m [job] Optimize image: static/assets/media/icons/redball4vol3.webp
+[33mcf2ce1e7[m [job] Optimize image: static/assets/media/icons/redball4vol2.webp
+[33m524ec0a9[m [job] Optimize image: static/assets/media/icons/redball4.webp
+[33m0d58c2df[m [job] Optimize image: static/assets/media/icons/redball2.webp
+[33ma3510359[m [job] Optimize image: static/assets/media/icons/redball1.webp
+[33me21fa4b5[m [job] Optimize image: static/assets/media/icons/rainbowtower.webp
+[33mc0227b4d[m [job] Optimize image: static/assets/media/icons/rainbowobby.webp
+[33m421c6f37[m [job] Optimize image: static/assets/media/icons/r6.webp
+[33m74ccf035[m [job] Optimize image: static/assets/media/icons/qb.jpg
+[33mfb94316e[m [job] Optimize image: static/assets/media/icons/ptr.webp
+[33mfb7df847[m [job] Optimize image: static/assets/media/icons/proton.webp
+[33m01ccb7c4[m [job] Optimize image: static/assets/media/icons/precision.webp
+[33md8b66e35[m [job] Optimize image: static/assets/media/icons/pranx.webp
+[33m13332105[m [job] Optimize image: static/assets/media/icons/powerline.webp
+[33m9652cb16[m [job] Optimize image: static/assets/media/icons/poki.webp
+[33m20935df9[m [job] Optimize image: static/assets/media/icons/pl.webp
+[33m1c4ce433[m [job] Optimize image: static/assets/media/icons/pizzeria.webp
+[33m3d49b250[m [job] Optimize image: static/assets/media/icons/pizza-tower.webp
+[33m90131c63[m [job] Optimize image: static/assets/media/icons/pixel-shooter.webp
+[33m46186a62[m [job] Optimize image: static/assets/media/icons/pix.webp
+[33m25761f90[m [job] Optimize image: static/assets/media/icons/pinterest.webp
+[33m680a4595[m [job] Optimize image: static/assets/media/icons/pdn.png
+[33m4f490edc[m [job] Optimize image: static/assets/media/icons/pc.png
+[33m8a389c7a[m [job] Optimize image: static/assets/media/icons/parkourblock3d.webp
+[33mb4879eeb[m [job] Optimize image: static/assets/media/icons/paramount.webp
+[33m36d986a2[m [job] Optimize image: static/assets/media/icons/paperio.webp
+[33m4bcbf3d3[m [job] Optimize image: static/assets/media/icons/paper-mario-64.webp
+[33mfdb61a8d[m [job] Optimize image: static/assets/media/icons/papaswingeria.webp
+[33mad424bff[m [job] Optimize image: static/assets/media/icons/papassushiria.webp
+[33m08a7d789[m [job] Optimize image: static/assets/media/icons/papasscooperia.webp
+[33m64989376[m [job] Optimize image: static/assets/media/icons/papaspancakeria.webp
+[33ma6437f35[m [job] Optimize image: static/assets/media/icons/papasfreezeria.webp
+[33md03b053b[m [job] Optimize image: static/assets/media/icons/papascheeseria.webp
+[33mf77e3917[m [job] Optimize image: static/assets/media/icons/papasburgeria.webp
+[33mdbce7197[m [job] Optimize image: static/assets/media/icons/papa-louie-3.webp
+[33m6d14dc68[m [job] Optimize image: static/assets/media/icons/ovo.webp
+[33m6fb8159b[m [job] Optimize image: static/assets/media/icons/outlook.webp
+[33m69dd6c92[m [job] Optimize image: static/assets/media/icons/osm.webp
+[33m57a0364e[m [job] Optimize image: static/assets/media/icons/now-gg.webp
+[33m951c3b40[m [job] Optimize image: static/assets/media/icons/ninja-cat.webp
+[33m98aebbe0[m [job] Optimize image: static/assets/media/icons/nguidle.webp
+[33mcf2b6c85[m [job] Optimize image: static/assets/media/icons/ng.jpg
+[33m0f80552c[m [job] Optimize image: static/assets/media/icons/nfl.webp
+[33m3123459b[m [job] Optimize image: static/assets/media/icons/newgrounds.webp
+[33m540ec3e5[m [job] Optimize image: static/assets/media/icons/nealfun.webp
+[33m312c5f9c[m [job] Optimize image: static/assets/media/icons/nba.webp
+[33m293aa409[m [job] Optimize image: static/assets/media/icons/narrowone.webp
+[33mdf1a6b1a[m [job] Optimize image: static/assets/media/icons/na.webp
+[33mf0b0697e[m [job] Optimize image: static/assets/media/icons/mx3m.webp
+[33m05e35f1e[m [job] Optimize image: static/assets/media/icons/mx3m-winter.webp
+[33mcafe72d2[m [job] Optimize image: static/assets/media/icons/mx3m-spooky.webp
+[33mb0925b17[m [job] Optimize image: static/assets/media/icons/mrmine.webp
+[33m2c52a5a8[m [job] Optimize image: static/assets/media/icons/movie-web.webp
+[33m2e926639[m [job] Optimize image: static/assets/media/icons/mortal-kombat-4.webp
+[33ma57ded08[m [job] Optimize image: static/assets/media/icons/mope-io.webp
+[33mefc8560a[m [job] Optimize image: static/assets/media/icons/moo.webp
+[33me56d4314[m [job] Optimize image: static/assets/media/icons/mobsinc.webp
+[33m07bf59e2[m [job] Optimize image: static/assets/media/icons/mm.webp
+[33mcdec2691[m [job] Optimize image: static/assets/media/icons/mlb.webp
+[33m63d95d29[m [job] Optimize image: static/assets/media/icons/mk48io.webp
+[33m076f6533[m [job] Optimize image: static/assets/media/icons/messenger.webp
+[33mee1f8280[m [job] Optimize image: static/assets/media/icons/mergefruit.webp
+[33m34f5ab7a[m [job] Optimize image: static/assets/media/icons/melonplayground.webp
+[33m83f0f23c[m [job] Optimize image: static/assets/media/icons/mc.webp
+[33m9d7cd19a[m [job] Optimize image: static/assets/media/icons/masked-forces.webp
+[33m60cba1ed[m [job] Optimize image: static/assets/media/icons/mariokartds.jpg
+[33md27b90f3[m [job] Optimize image: static/assets/media/icons/mario-kart-64.webp
+[33m08ce022b[m [job] Optimize image: static/assets/media/icons/marblesgarden.webp
+[33m78be5d33[m [job] Optimize image: static/assets/media/icons/maddennfl24.webp
+[33m5e0773cf[m [job] Optimize image: static/assets/media/icons/madalinstuntcars3.webp
+[33m5337d8d4[m [job] Optimize image: static/assets/media/icons/madalinstuntcars2.webp
+[33mb1470c82[m [job] Optimize image: static/assets/media/icons/madalinmultiplayer.webp
+[33md2cf7e36[m [job] Optimize image: static/assets/media/icons/ltf_idle.webp
+[33m8878f0c0[m [job] Optimize image: static/assets/media/icons/lp.webp
+[33m91ec38e0[m [job] Optimize image: static/assets/media/icons/louie2.webp
+[33m92b27cd5[m [job] Optimize image: static/assets/media/icons/louie1.webp
+[33md1e49425[m [job] Optimize image: static/assets/media/icons/lostgamerio.webp
+[33m26e01f9d[m [job] Optimize image: static/assets/media/icons/lordz.webp
+[33md897bce7[m [job] Optimize image: static/assets/media/icons/lofi.webp
+[33m3adfb014[m [job] Optimize image: static/assets/media/icons/learntofly3.webp
+[33me475cb51[m [job] Optimize image: static/assets/media/icons/krunker.webp
+[33m6e330974[m [job] Optimize image: static/assets/media/icons/km.webp
+[33m635b9a8b[m [job] Optimize image: static/assets/media/icons/kirka.webp
+[33mb60c61c3[m [job] Optimize image: static/assets/media/icons/kirby.webp
+[33m9a3fc859[m [job] Optimize image: static/assets/media/icons/kiomet.webp
+[33m1384429f[m [job] Optimize image: static/assets/media/icons/just-fall-lol.webp
+[33m1a9bf8bb[m [job] Optimize image: static/assets/media/icons/johnnyupgrade.webp
+[33mdda5cdc5[m [job] Optimize image: static/assets/media/icons/jetpackjoyride.webp
+[33m24dafa5d[m [job] Optimize image: static/assets/media/icons/jellymario.webp
+[33m20ec8f02[m [job] Optimize image: static/assets/media/icons/jacksmith.webp
+[33m2aa4f29e[m [job] Optimize image: static/assets/media/icons/iv.webp
+[33mb4bae194[m [job] Optimize image: static/assets/media/icons/itch.webp
+[33m82076d11[m [job] Optimize image: static/assets/media/icons/isleward.webp
+[33mbd79749d[m [job] Optimize image: static/assets/media/icons/interactive-buddy.webp
+[33madd8d6c3[m [job] Optimize image: static/assets/media/icons/insta.webp
+[33me8cec235[m [job] Optimize image: static/assets/media/icons/idlestartup.webp
+[33m6288c907[m [job] Optimize image: static/assets/media/icons/idlebreakout.webp
+[33m5e464607[m [job] Optimize image: static/assets/media/icons/hw.webp
+[33m2ad7b37a[m [job] Optimize image: static/assets/media/icons/hordes.webp
+[33m146dfa93[m [job] Optimize image: static/assets/media/icons/hole.webp
+[33m11a37a40[m [job] Optimize image: static/assets/media/icons/hexarena.webp
+[33mfd106ccf[m [job] Optimize image: static/assets/media/icons/help_center_googlefonts.png
+[33mfb1c4dd7[m [job] Optimize image: static/assets/media/icons/helixjump.webp
+[33me520d362[m [job] Optimize image: static/assets/media/icons/heartgold.webp
+[33m29fe879c[m [job] Optimize image: static/assets/media/icons/hd.webp
+[33m1e31c51c[m [job] Optimize image: static/assets/media/icons/hbo.webp
+[33m9718aad9[m [job] Optimize image: static/assets/media/icons/happywheels.webp
+[33mc1c4865c[m [job] Optimize image: static/assets/media/icons/half-life.webp
+[33m957968d7[m [job] Optimize image: static/assets/media/icons/gz.webp
+[33mc1c326fe[m [job] Optimize image: static/assets/media/icons/gunspin.webp
+[33me4f65f9a[m [job] Optimize image: static/assets/media/icons/guilded.webp
+[33m32363e43[m [job] Optimize image: static/assets/media/icons/gswitch3.webp
+[33mb314ec32[m [job] Optimize image: static/assets/media/icons/gswitch2.webp
+[33m27c5a00a[m [job] Optimize image: static/assets/media/icons/gswitch.webp
+[33m69c36ddd[m [job] Optimize image: static/assets/media/icons/gpt.jpg
+[33m2039f73e[m [job] Optimize image: static/assets/media/icons/googlefeud.webp
+[33mc51e3e64[m [job] Optimize image: static/assets/media/icons/googlebaseball.webp
+[33m4a9ae748[m [job] Optimize image: static/assets/media/icons/google.webp
+[33m63a3c9a9[m [job] Optimize image: static/assets/media/icons/golden-eye-007.webp
+[33mfaba98fa[m [job] Optimize image: static/assets/media/icons/goal.webp
+[33mbc4a9a41[m [job] Optimize image: static/assets/media/icons/gmail.webp
+[33mbcc94b98[m [job] Optimize image: static/assets/media/icons/gm.png
+[33m4955464b[m [job] Optimize image: static/assets/media/icons/gladihoppers.webp
+[33m9c192aac[m [job] Optimize image: static/assets/media/icons/github.webp
+[33md1a7006b[m [job] Optimize image: static/assets/media/icons/gidd.webp
+[33m9206b446[m [job] Optimize image: static/assets/media/icons/getaway.webp
+[33mbeebe880[m [job] Optimize image: static/assets/media/icons/genshinimpact.webp
+[33m09bba550[m [job] Optimize image: static/assets/media/icons/gemini.webp
+[33mbec37e92[m [job] Optimize image: static/assets/media/icons/geforce-now.webp
+[33md81a662e[m [job] Optimize image: static/assets/media/icons/gc2.webp
+[33me5f957d2[m [job] Optimize image: static/assets/media/icons/gba.webp
+[33mf2dec54c[m [job] Optimize image: static/assets/media/icons/gba.png
+[33m9f1077c5[m [job] Optimize image: static/assets/media/icons/garticphone.webp
+[33m74a9b1d4[m [job] Optimize image: static/assets/media/icons/freefire.webp
+[33m2b8f0b76[m [job] Optimize image: static/assets/media/icons/fortnite.webp
+[33m09e5c9db[m [job] Optimize image: static/assets/media/icons/fnf.webp
+[33m265ca308[m [job] Optimize image: static/assets/media/icons/fnaw.webp
+[33m74e52b59[m [job] Optimize image: static/assets/media/icons/fmhy.webp
+[33md93a0d1e[m [job] Optimize image: static/assets/media/icons/florr.webp
+[33mf96cea74[m [job] Optimize image: static/assets/media/icons/flixhq.webp
+[33m7e890947[m [job] Optimize image: static/assets/media/icons/firefox.webp
+[33me59c7897[m [job] Optimize image: static/assets/media/icons/fireboyandwatergirllighttemple.webp
+[33m0a8f97fd[m [job] Optimize image: static/assets/media/icons/fireboyandwatergirlforesttemple.webp
+[33mdb4b6337[m [job] Optimize image: static/assets/media/icons/fireboyandwatergirlfairytales.webp
+[33m0abb2f5a[m [job] Optimize image: static/assets/media/icons/fireboyandwatergirlelements.webp
+[33mf2aae067[m [job] Optimize image: static/assets/media/icons/fireboyandwatergirlcrystaltemple.webp
+[33m17730dc9[m [job] Optimize image: static/assets/media/icons/fifa.webp
+[33m5e759c66[m [job] Optimize image: static/assets/media/icons/feedvid.webp
+[33m4d45f20b[m [job] Optimize image: static/assets/media/icons/fancypantsadventures2.webp
+[33m3df440a5[m [job] Optimize image: static/assets/media/icons/fancypantsadventures.webp
+[33m9a91a1f1[m [job] Optimize image: static/assets/media/icons/fancade.jpg
+[33m876f0424[m [job] Optimize image: static/assets/media/icons/fallout2.webp
+[33mf9ae100c[m [job] Optimize image: static/assets/media/icons/evio.webp
+[33med29e201[m [job] Optimize image: static/assets/media/icons/evadesio.webp
+[33m9270dee2[m [job] Optimize image: static/assets/media/icons/espn.webp
+[33m99c30294[m [job] Optimize image: static/assets/media/icons/ep.png
+[33m3b8775b0[m [job] Optimize image: static/assets/media/icons/easports-ufc.webp
+[33m5980be7e[m [job] Optimize image: static/assets/media/icons/easports-fcmobile24.webp
+[33m5ccfbc2b[m [job] Optimize image: static/assets/media/icons/earntodie2012part2.webp
+[33m5fb814e6[m [job] Optimize image: static/assets/media/icons/dynast-io.webp
+[33m6d6e765a[m [job] Optimize image: static/assets/media/icons/ducklife.webp
+[33mceed2e05[m [job] Optimize image: static/assets/media/icons/duckduckgo.webp
+[33m6a674576[m [job] Optimize image: static/assets/media/icons/ds.webp
+[33m6a95b979[m [job] Optimize image: static/assets/media/icons/drift-hunters.webp
+[33macda84bc[m [job] Optimize image: static/assets/media/icons/dreader.webp
+[33ma3a26bea[m [job] Optimize image: static/assets/media/icons/doom2.webp
+[33m2f64b7e1[m [job] Optimize image: static/assets/media/icons/doodlejump.webp
+[33mf5d5c0d9[m [job] Optimize image: static/assets/media/icons/doge-miner-1.webp
+[33m34a5bf7e[m [job] Optimize image: static/assets/media/icons/dm.webp
+[33m6f52bb7a[m [job] Optimize image: static/assets/media/icons/dl4.webp
+[33m7062b045[m [job] Optimize image: static/assets/media/icons/digdigio.webp
+[33m68121e3c[m [job] Optimize image: static/assets/media/icons/diep.webp
+[33mc71b69d7[m [job] Optimize image: static/assets/media/icons/deepest-sword.webp
+[33m398b4ca1[m [job] Optimize image: static/assets/media/icons/deeeepio.webp
+[33mba35f8a6[m [job] Optimize image: static/assets/media/icons/deal-or-no-deal.webp
+[33mb4eb61e4[m [job] Optimize image: static/assets/media/icons/deadshot.webp
+[33m99b1a901[m [job] Optimize image: static/assets/media/icons/dc.jpg
+[33m3371d13b[m [job] Optimize image: static/assets/media/icons/db.webp
+[33m12fe5e71[m [job] Optimize image: static/assets/media/icons/da.webp
+[33me0753a43[m [job] Optimize image: static/assets/media/icons/custom.webp
+[33m97716618[m [job] Optimize image: static/assets/media/icons/cupcakeria.webp
+[33m920ef86c[m [job] Optimize image: static/assets/media/icons/csgoparkour.webp
+[33mea932417[m [job] Optimize image: static/assets/media/icons/cs16.webp
+[33m75987834[m [job] Optimize image: static/assets/media/icons/cryzen.webp
+[33mbad5540b[m [job] Optimize image: static/assets/media/icons/crazy.webp
+[33m6f87c028[m [job] Optimize image: static/assets/media/icons/cr.webp
+[33me6de744d[m [job] Optimize image: static/assets/media/icons/coolmath.webp
+[33m8be3f470[m [job] Optimize image: static/assets/media/icons/cookingmama.jpg
+[33ma3ee34b5[m [job] Optimize image: static/assets/media/icons/cookierunkingdom.webp
+[33m2f28cf01[m [job] Optimize image: static/assets/media/icons/cookieclicker.webp
+[33m8c105548[m [job] Optimize image: static/assets/media/icons/cn.png
+[33m2d4ed7f6[m [job] Optimize image: static/assets/media/icons/cluster-rush.webp
+[33m82c270ac[m [job] Optimize image: static/assets/media/icons/clickerheros.webp
+[33m3361f045[m [job] Optimize image: static/assets/media/icons/chess.webp
+[33m3cd9fc4c[m [job] Optimize image: static/assets/media/icons/chatgpt.webp
+[33mb62b58c0[m [job] Optimize image: static/assets/media/icons/characterai.webp
+[33m9ff2d6f5[m [job] Optimize image: static/assets/media/icons/celeste.webp
+[33mbcf02f43[m [job] Optimize image: static/assets/media/icons/cat-ninja.webp
+[33m03ceeabb[m [job] Optimize image: static/assets/media/icons/canva.webp
+[33m8a4c7089[m [job] Optimize image: static/assets/media/icons/candyjump.webp
+[33me623ab75[m [job] Optimize image: static/assets/media/icons/candybox.webp
+[33m13a817d9[m [job] Optimize image: static/assets/media/icons/buzzfeed.webp
+[33mb3faa8b7[m [job] Optimize image: static/assets/media/icons/burritobison.webp
+[33me1570d0e[m [job] Optimize image: static/assets/media/icons/build-now.webp
+[33m86378f62[m [job] Optimize image: static/assets/media/icons/buckshotroulette.webp
+[33m90e2c0f0[m [job] Optimize image: static/assets/media/icons/btd4.webp
+[33m7c36c962[m [job] Optimize image: static/assets/media/icons/braintest3.webp
+[33mf52e9ac4[m [job] Optimize image: static/assets/media/icons/braintest2.webp
+[33m15c25e16[m [job] Optimize image: static/assets/media/icons/braintest.webp
+[33me1228d04[m [job] Optimize image: static/assets/media/icons/br.webp
+[33m6c927af7[m [job] Optimize image: static/assets/media/icons/book2.webp
+[33m85ce4eaa[m [job] Optimize image: static/assets/media/icons/bloxd-io.webp
+[33m3d8650de[m [job] Optimize image: static/assets/media/icons/bloonstd2.webp
+[33m9c994dc5[m [job] Optimize image: static/assets/media/icons/bloonstd.webp
+[33m322778b4[m [job] Optimize image: static/assets/media/icons/bl.webp
+[33m8a5ca8f2[m [job] Optimize image: static/assets/media/icons/bitlife.webp
+[33m52cf73f7[m [job] Optimize image: static/assets/media/icons/bigtowertinysquare.webp
+[33mb1a20808[m [job] Optimize image: static/assets/media/icons/biggiecheese.webp
+[33m76b669e5[m [job] Optimize image: static/assets/media/icons/basketball-stars.webp
+[33m0523cbdc[m [job] Optimize image: static/assets/media/icons/basketball-legends.webp
+[33m92f18109[m [job] Optimize image: static/assets/media/icons/basket-bros.webp
+[33m14dcce0b[m [job] Optimize image: static/assets/media/icons/banditrip.webp
+[33mc23c147d[m [job] Optimize image: static/assets/media/icons/bakeria.webp
+[33m5b7698ea[m [job] Optimize image: static/assets/media/icons/arrasio.webp
+[33m2e41eb16[m [job] Optimize image: static/assets/media/icons/aptoide.webp
+[33m3814ea2e[m [job] Optimize image: static/assets/media/icons/apex.webp
+[33m5f4e42bc[m [job] Optimize image: static/assets/media/icons/antwario.webp
+[33maaee908a[m [job] Optimize image: static/assets/media/icons/android.webp
+[33m35a1341b[m [job] Optimize image: static/assets/media/icons/amazon.webp
+[33m3761dfe0[m [job] Optimize image: static/assets/media/icons/amazon-luna.webp
+[33ma7bb537f[m [job] Optimize image: static/assets/media/icons/akinator.webp
+[33m4e45addf[m [job] Optimize image: static/assets/media/icons/ageofwar.webp
+[33m48c0bd49[m [job] Optimize image: static/assets/media/icons/agario.webp
+[33m16eb4893[m [job] Optimize image: static/assets/media/icons/adventure-capitalist.webp
+[33m37b2ebfc[m [job] Optimize image: static/assets/media/icons/addictinggames.webp
+[33m9cb51765[m [job] Optimize image: static/assets/media/icons/acww.webp
+[33m90cfcb13[m [job] Optimize image: static/assets/media/icons/aa.webp
+[33m0f94df1a[m [job] Optimize image: static/assets/media/icons/W3Schools.webp
+[33m6f9154aa[m [job] Optimize image: static/assets/media/icons/SVI.webp
+[33mfbc9a608[m [job] Optimize image: static/assets/media/icons/SMB.webp
+[33m38ee79fb[m [job] Optimize image: static/assets/media/icons/SF.webp
+[33m20d7dcca[m [job] Optimize image: static/assets/media/icons/PS2.webp
+[33m65a6c36c[m [job] Optimize image: static/assets/media/icons/OR.webp
+[33m51eac6f4[m [job] Optimize image: static/assets/media/icons/NGON.webp
+[33m11af1731[m [job] Optimize image: static/assets/media/icons/N64.webp
+[33md513b46f[m [job] Optimize image: static/assets/media/icons/MW.png
+[33m20b6b2ac[m [job] Optimize image: static/assets/media/icons/FNAFWeb.webp
+[33m7e544449[m [job] Optimize image: static/assets/media/icons/FNAF3.webp
+[33m227ef3a4[m [job] Optimize image: static/assets/media/icons/FNAF2.webp
+[33m69f5bb86[m [job] Optimize image: static/assets/media/icons/FM.png
+[33ma59e0824[m [job] Optimize image: static/assets/media/icons/DOOM.webp
+[33m1de175b1[m [job] Optimize image: static/assets/media/icons/C2048.webp
+[33m9d8401dd[m [job] Optimize image: static/assets/media/icons/BP.webp
+[33m59233a51[m [job] Optimize image: static/assets/media/icons/BFM.webp
+[33m1f91c90d[m [job] Optimize image: static/assets/media/icons/ADR.webp
+[33mf53a6fdb[m [job] Optimize image: static/assets/media/icons/8ball.webp
+[33me8bf19c0[m [job] Optimize image: static/assets/media/icons/60-second-burger-run.webp
+[33m02e70fcb[m [job] Optimize image: static/assets/media/icons/3slices.webp
+[33mb2b8e515[m [job] Optimize image: static/assets/media/icons/2D-Rocket-League.webp
+[33maf05efad[m [job] Optimize image: static/assets/media/icons/2048.webp
+[33m324e26bd[m [job] Optimize image: static/assets/media/icons/1v1-lol.webp
+[33m40155782[m [job] Optimize image: static/assets/media/icons/1.webp
+[33m9f93cf44[m [job] Optimize image: static/assets/media/favicon/worldhistoryencyclopedia.png
+[33mf3e89c1f[m [job] Optimize image: static/assets/media/favicon/wikipedia.png
+[33mc0b87dc8[m [job] Optimize image: static/assets/media/favicon/thesaurus.png
+[33m588e8adc[m [job] Optimize image: static/assets/media/favicon/smartpass.png
+[33mc9131a25[m [job] Optimize image: static/assets/media/favicon/schoology.png
+[33me5e4b943[m [job] Optimize image: static/assets/media/favicon/savvas-realize.png
+[33m0449fcb2[m [job] Optimize image: static/assets/media/favicon/quizlet.webp
+[33m5911d606[m [job] Optimize image: static/assets/media/favicon/powerschool.png
+[33mb9b90658[m [job] Optimize image: static/assets/media/favicon/noredink.webp
+[33mb693c056[m [job] Optimize image: static/assets/media/favicon/newsela.png
+[33m9e42b4e1[m [job] Optimize image: static/assets/media/favicon/nearpod.png
+[33ma976c852[m [job] Optimize image: static/assets/media/favicon/naviance.png
+[33m7a74a239[m [job] Optimize image: static/assets/media/favicon/minga.png
+[33mc56fa3d7[m [job] Optimize image: static/assets/media/favicon/main.png
+[33ma04d659d[m [job] Optimize image: static/assets/media/favicon/main-inverted.png
+[33mad606c52[m [job] Optimize image: static/assets/media/favicon/khan.png
+[33m7096a2eb[m [job] Optimize image: static/assets/media/favicon/kami.png
+[33mdcc8c540[m [job] Optimize image: static/assets/media/favicon/ixl.png
+[33m7ea67e6b[m [job] Optimize image: static/assets/media/favicon/googleforms.png
+[33m5965752a[m [job] Optimize image: static/assets/media/favicon/google.png
+[33meabfd6ae[m [job] Optimize image: static/assets/media/favicon/google-meet.png
+[33m6fbb2662[m [job] Optimize image: static/assets/media/favicon/goguardian.png
+[33mcef82e42[m [job] Optimize image: static/assets/media/favicon/goguardian-lock.png
+[33m5dae3768[m [job] Optimize image: static/assets/media/favicon/gmail.png
+[33mab6401a1[m [job] Optimize image: static/assets/media/favicon/favicon.png
+[33m3dd75c85[m [job] Optimize image: static/assets/media/favicon/edpuzzle.png
+[33m513ebcc3[m [job] Optimize image: static/assets/media/favicon/ducksters.png
+[33m8729f7eb[m [job] Optimize image: static/assets/media/favicon/drive.png
+[33m24a94889[m [job] Optimize image: static/assets/media/favicon/dictionary.png
+[33m70848ac2[m [job] Optimize image: static/assets/media/favicon/deltamath.png
+[33ma161e531[m [job] Optimize image: static/assets/media/favicon/clever.png
+[33m76cf35c5[m [job] Optimize image: static/assets/media/favicon/classroom.png
+[33m500e9a63[m [job] Optimize image: static/assets/media/favicon/classlink-login.png
+[33m0c8fabe5[m [job] Optimize image: static/assets/media/favicon/canvas.png
+[33ma5f46931[m [job] Optimize image: static/assets/media/favicon/campus.png
+[33m65536a73[m [job] Optimize image: static/assets/media/favicon/britannica.png
+[33m73e0aa49[m [job] Optimize image: static/assets/media/background/full-inverted.png
+[33mfd648289[m Merge pull request #837 from qrs/main
+[33m3284a675[m fix: change last updated date
+[33m9e3e29f6[m Merge pull request #836 from qrs/main
+[33m70a22cea[m fix: fixed filters and searching on apps,games, tools + fixed custom background + remove custom themes (broken)
+[33m65e1448a[m Merge pull request #835 from qrs/patch-1
+[33m81bbcaa0[m chore: fix paths for local assets
+[33mc5f13bd7[m Merge branch 'main' of https://github.com/UseInterstellar/Interstellar
+[33m841048fd[m chore: remove .env from password protection
+[33m32fec524[m Update ads.yml
+[33m2f08313f[m Update ads.yml
+[33m42807c10[m chore: remove ads from domains with adsense
+[33m0f68059c[m chore: remove ads from domains with adsense
+[33m3863d323[m Removed Monetag
+[33mf6977cd6[m Monetag
+[33mcc3b94e7[m Monetag Script
+[33m71887430[m Google Adsense Script
+[33mae513c04[m V.5.25 - Update Ads
+[33m479eb539[m Create ads.txt
+[33mdf429f8b[m Fix deployment on Koyeb
+[33m8f315656[m Merge branch 'main' of https://github.com/UseInterstellar/Interstellar
+[33mf8c98085[m Fix deployment to vercel
+[33m52bc45b8[m Update FUNDING.yml
+[33m02324232[m Update FUNDING.yml
+[33mb84ca493[m Re-Added Ads
+[33m632bdab5[m Merge branch 'Ad-Free' of https://github.com/UseInterstellar/Interstellar into Ad-Free
+[33m22897ae1[m Fixed Icons + Formatted
+[33mc84401c4[m Remove ads from HTML files
+[33mcb1491d1[m Disable password protection when env.challenge is set to false
+[33m1055f465[m Remove ads from HTML files
+[33m937c654c[m Merge pull request #799 from UseInterstellar/dependabot/npm_and_yarn/mime-4.0.4
+[33m3c8c9f5b[m Bump mime from 4.0.3 to 4.0.4
+[33m76d61557[m Merge pull request #797 from UseInterstellar/dependabot/npm_and_yarn/biomejs/biome-1.8.3
+[33m7cb4fc15[m Bump @biomejs/biome from 1.8.2 to 1.8.3
+[33md85ba8d0[m Merge pull request #793 from airtag8892/upstream
+[33m11b03693[m something
+[33me43ee7db[m V5.2.4 - Updated Schema Version
+[33m1585647d[m V5.2.5 - Updated Biome Config & Formatted
+[33mc82898a3[m Merge pull request #791 from UseInterstellar/dependabot/npm_and_yarn/biomejs/biome-1.8.2
+[33mc2b448e4[m Bump @biomejs/biome from 1.8.1 to 1.8.2
+[33mfff059bd[m V5.2.4 - Fix PNPM Lock
+[33m86f06c37[m V5.2.4 - Fixed Reloading, Formatted, Bumped File Versions, Updated Biome & Prettier Configs
+[33m59426aef[m Delete TODO.md
+[33m45649a14[m V5.2.4 - Updated Proxy Routes, Formatted, & Bumped File Versions
+[33m239e15cf[m Merge pull request #790 from UseInterstellar/revert-789-main
+[33m1cdadb5c[m Revert "Added color to disabled option text in settings"
+[33md80ca998[m Merge pull request #789 from Globalfun32y439y54/main
+[33mb7acfa68[m V5.2.4 - Add biome extension reccomendation, Update Local Assets, Linted, Formatted
+[33m00e77095[m update
+[33m52cf57c9[m V5.2.4 - Fix biome.json, Minify json files, Bumped file versions, Formatted
+[33m5bd869e1[m V5.2.4 - Added biome.json, Linted, Formatted, Bumped File Versions
+[33m4ece1dc7[m Merge pull request #788 from UseInterstellar/imgbot
+[33m7552093d[m [ImgBot] Optimize images
+[33md3a2dd58[m Merge pull request #787 from molkify/main
+[33ma9bca180[m V5.2.4 - Added more games
+[33m21694675[m V5.2.4 - Update JS Location + Remove pointless code
+[33m9e8a0470[m V5.2.4 - Removed lock files and formatted
+[33m64a04bc8[m Create TODO.md
+[33m6517f7ae[m Update ads.yml
+[33ma73bf378[m few fixes
+[33m5327a4a6[m Update README.md
+[33m230cbb9a[m Add Ad-Free Deployment Steps
+[33ma9845122[m Update ads.yml
+[33me4bd8447[m Correct Branch Name
+[33mbbb2e2bf[m Merge pull request #786 from molkify/main
+[33m5177c37b[m Update and rename ad-free.yml to ads.yml
+[33mddb03dd4[m Create ad-free.yml
+[33m9858f37f[m gba emu
+[33m168ff043[m Merge pull request #783 from airtag8892/upstream
+[33m447348b8[m sky theme
+[33m3f185cfb[m Merge pull request #781 from UseInterstellar/IncognitoTGT-patch-1
+[33ma2f29fd4[m Update README.md
+[33mc94a8fae[m Merge pull request #776 from UseInterstellar/dependabot/npm_and_yarn/prettier-3.3.2
+[33m51dfcc60[m Bump prettier from 3.3.1 to 3.3.2
+[33mda1fc316[m Minor css fixes and more (#774)
+[33md196a868[m V5.2.4 - Updated Nav Bar & Tabs CSS + Formatted + Bumped File Versions
+[33m3a51e07d[m Merge pull request #772 from 3kho/main
+[33mc3beddb1[m [job] Prettier formatting
+[33m486d1e49[m [job] Prettier formatting
+[33m77b265b0[m [job] Prettier formatting
+[33m82a1e1db[m [job] Format code
+[33m5cc321ec[m Bundled commit
+[33mb7d1473b[m Bundled commit
+[33m05e52e11[m Bundled commit
+[33mc58c0fd7[m Bundled commit
+[33mdaed5a7c[m Bundled commit
+[33mbf2fb2fb[m Bundled commit
+[33m24b3c0cd[m Bundled commit
+[33m21119439[m Bundled commit
+[33m8f539ae4[m Bundled commit
+[33m823b6e30[m Bundled commit
+[33m3b5a25e0[m Fix about:blank setting
+[33m7ea64bac[m Bundled commit
+[33m48a40183[m Bundled commit
+[33me01575d0[m Bundled commit
+[33mb114da78[m Bundled commit
+[33m70c73c38[m Improvements to the loader
+[33m3ccf07ac[m Add bun commands and fix links to the README.md
+[33m0fc235f0[m Merge remote-tracking branch 'origin/main'
+[33m0a28df8f[m V5.2.4 - Added Custom Theme Support & Fixed Settings JS
+[33m09f17706[m Update global.css
+[33md5fed8f2[m Merge pull request #771 from 3kho/main
+[33m665cb2e7[m Fix app links and remove broken ones
+[33m6c0de34d[m [job] Prettier formatting
+[33m46740414[m [job] Optimize image
+[33me07b4276[m [job] Optimize image
+[33mdda3e988[m [job] Optimize image
+[33m90481ebb[m [job] Optimize image
+[33m1dbaa2fe[m Update repos and add bun support
+[33m0ad2ba1c[m Fix background loading
+[33m4968f618[m[33m ([m[1;33mtag: V5.2.3[m[33m)[m V5.2.4 - Formatted + Bumped File Versions
+[33ma9a34e1e[m V5.2.4 - Added Inverted Theme + Formatted
+[33m53022060[m V5.2.4 - Decluttered our CSS + Formatted
+[33md69e74d1[m Merge pull request #770 from airtag8892/upstream
+[33mb5145b90[m added things
+[33mbf9910fe[m Merge pull request #769 from UseInterstellar/imgbot
+[33m77277743[m [ImgBot] Optimize images
+[33med6dda0f[m V5.2.3 - Added more apps
+[33m19c225f8[m V5.2.3 - Reverted Ads
+[33ma7572db2[m V5.2.3 - Updated Ads + Formatted
+[33mdd17cfd1[m V5.2.3 - Fix ReadMe Formatting
+[33m6b0409d6[m Merge pull request #761 from UseInterstellar/dependabot/npm_and_yarn/prettier-3.3.1
+[33m12d73c93[m Bump prettier from 3.3.0 to 3.3.1
+[33m0f38e65a[m Merge pull request #758 from RisingGlitch/main
+[33m6336cb23[m last one, I dont promise
+[33m48143968[m Merge pull request #757 from RisingGlitch/main
+[33m9f840bd7[m ok
+[33mf84bac82[m fixes for the fixes
+[33mf3b6dd15[m Merge pull request #756 from RisingGlitch/main
+[33mcae237cf[m a bit more small fixes
+[33mcfb64548[m small fixes
+[33ma8b511a1[m Add abilty to add css files and use them as custom themes
+[33mfec4ed42[m Merge pull request #751 from UseInterstellar/dependabot/npm_and_yarn/prettier-3.3.0
+[33mc10f7eed[m Bump prettier from 3.2.5 to 3.3.0
+[33m8c76ba1f[m V5.2.3 - Update PrettierIgnore
+[33m62e64deb[m V5.2.3 - Remove ads from the proxy page, Update ads + Formatted
+[33m6e64149c[m V5.2.3 - Update Password Protection + Formatted
+[33mb075be02[m V5.2.3 - Updated Ads & Formatted
+[33m03beb654[m V5.2.3 - Updated RandomURL Script + Formatted
+[33m2bb7d4f8[m Merge pull request #746 from theskid22/main
+[33mcc03c09e[m Merge branch 'UseInterstellar:main' into main
+[33mf916beec[m Added cloaking for websites other than NASA
+[33m92da134f[m V5.2.3 - Updated Ads, Formatted, Updated Prettier
+[33m45e039f0[m Update s.js
+[33mee7ecb5b[m Merge pull request #744 from molkify/main
+[33mea523093[m Merge branch 'main' into main
+[33maecac606[m Merge pull request #745 from UseInterstellar/imgbot
+[33m8f35bcbb[m [ImgBot] Optimize images
+[33mab43465c[m Merge pull request #2 from molkify/ds-games
+[33m38600c4c[m Update g.min.json
+[33m630212a8[m V5.2.3 - Fixed Logo + Removed NG Space Company + Formatted
+[33m81c9c5e8[m Update g.json
+[33m3455651b[m Add files via upload
+[33m9ab2eef0[m vroom
+[33m1950e5f7[m Merge pull request #743 from molkify/main
+[33m5fbbe7e9[m Merge pull request #1 from molkify/spacehey-i-think
+[33m6b7e13c8[m Update a.min.json
+[33m0aa9c793[m Update a.json
+[33m5ee7099d[m spacehey
+[33mb68e94a0[m myspace ripoff LOLOLO
+[33m57e4b9e2[m V5.2.3 - Bumped file versions
+[33m4733c7a3[m Merge pull request #740 from UseInterstellar/ab-fix
+[33m2d3676a5[m Merge pull request #739 from natleef/main
+[33m2ca2563a[m fix aboutblank toggle
+[33m0ebd4ba0[m Update t.min.json
+[33m041d2226[m Update t.json
+[33m2e9aabc8[m Delete static/assets/media/icons/zg.png
+[33m52d2203f[m Add files via upload
+[33md686271f[m V5.2.3 - Cache Local Games, Add Space Company, Formatted
+[33m694879af[m V5.2.3 - Bump file versions
+[33mfe36d910[m Merge pull request #730 from WatchGamingVideos/patch-5
+[33m55e57481[m Merge pull request #731 from WatchGamingVideos/patch-6
+[33m96422bc9[m Update g.json
+[33mde719001[m Fancade
+[33m8ac6d059[m Merge pull request #727 from natleef/main
+[33mfa05d76c[m Merge pull request #728 from WatchGamingVideos/patch-4
+[33mb31fdaa4[m remove taming.io error in g.min.json
+[33m729fa350[m Update g.json
+[33md698828c[m Merge pull request #726 from uhidontkno/patch-1
+[33mfb23f148[m Improve README
+[33m5407a2f4[m V5.2.3 - Removed some of the ads + Fixed Idle Breakout + Formatted
+[33m155e5c08[m V5.2.3 - Updated Ads
+[33m94c8e7a7[m V5.2.3 - Fixed Tabs Script
+[33m7e28da10[m V5.2.3 - Fixed Tabs Script
+[33mcc5483d6[m V5.2.3 - Updated Ads & Tabs Script
+[33mbfc5a8c1[m V5.2.3 - Fixed Local Games, Moved Masqr Setup, Formatted
+[33m0b7cd17f[m V5.2.3 - Allow alerts while on the tabs page, Allow no image for apps, Better quality icons
+[33m91d3d619[m V5.2.3 - Merged other versions of apps into one app to remove clutter + Formatted
+[33m4b80f83f[m V5.2.3 - Updated ads + Formatted
+[33m4757aaf5[m V5.2.3 - Bump file version
+[33me83642bf[m Merge pull request #719 from uhidontkno/main
+[33md360f576[m V5.2.3 - Updated Ads
+[33mdcfccda5[m Resolve #715
+[33m2d051c84[m V5.2.3 - Update Supported Versions
+[33mc7adf925[m V5.2.3 - Fixed settings js
+[33m4cf6a5a5[m V5.2.3 - Fixed Masqr
+[33ma047d445[m V5.2.3 - Fixed issue with the first tab
+[33md535122a[m V5.2.3 - Added Masqr & Updated Version
+[33m66694185[m[33m ([m[1;33mtag: V5.2.2[m[33m)[m V5.2.2 - Moved apps script + Formatted
+[33m027e5450[m Merge branch 'main' of https://github.com/UseInterstellar/Interstellar
+[33m785dde4d[m V5.2.2 - Dustinguish between active and inactive tabs (#717)
+[33m55a39ce9[m Added note for Codespaces Deployment.
+[33mb25f639d[m V5.2.2 - Updated Ads + Formatted
+[33m31052942[m V5.2.2 - Fixed ReadMe
+[33m10b9ea70[m V5.2.2 - Removed Movie Web
+[33m193a99b7[m V5.2.2 - Revert CSS Changes done for banner ads
+[33mdbf68c2b[m V5.2.2 - Removed banner ads + Formatted
+[33m8a41f83c[m V5.2.2 - Properly fit iframes on the tabs page
+[33m1a1026fd[m V5.2.2 - Fixed Geforce Now Pointer Bug
+[33m9829048f[m V5.2.2 - Temporarily removed option to disable ads
+[33mdc22cb7c[m V5.2.2 - Temporary Ad Fix
+[33mde72a667[m V5.2.2 - Updated Ads & Formatted
+[33m3628d8a3[m V5.2.2 - Added tools page
+[33ma5318ab2[m Merge pull request #712 from UseInterstellar/imgbot
+[33m75e4b443[m [ImgBot] Optimize images
+[33m702ede25[m Merge pull request #710 from airtag8892/upstream
+[33m9f3d007a[m add 2 PBS LearningMedia tab cloaks
+[33m1dec28a3[m add naviance student tab cloak
+[33m2292acf2[m add 3 world book online tab cloaks
+[33mb532bf24[m add smartpass tab cloak
+[33m8d9674b4[m add savvas realize tab cloak
+[33mfa859409[m V5.2.2 - Prevent links from being opened directly in your browser + Formatted
+[33m504670e8[m V5.2.2 - Remove Duplicate 404 Code, Fixed Asset Routes, Excluded more directories
+[33m468f7e42[m V5.2.2 - Removed Ultraviolet Dependency, Excluded Pointless Files, Formatted
+[33m591dfba2[m V5.2.2 - Corrected version, Fixed last updated in settings
+[33m08ae7a86[m[33m ([m[1;33mtag: V5.2.1[m[33m)[m V5.2.1 - Added 404 Page, Updated Tabs
+[33mcaac8eec[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m4ae1ac37[m V5.2.1 - Fixed Tabs Bugs + Reduced Size + Merged Apps & Games Scripts + Formatted
+[33m29e4ffef[m Merge pull request #689 from bruhwhyamiso-templates/main
+[33m7abfdecc[m webp
+[33m0a7753ad[m Merge pull request #681 from natleef/main
+[33mf03581f0[m Update g.min.json
+[33mc68de247[m Update g.json
+[33m313bda74[m reverting the change because i added it to apps instead of games lmao
+[33m69343145[m Merge branch 'UseInterstellar:main' into main
+[33m23a59099[m Add files via upload
+[33m5f488471[m Update a.json
+[33ma8e5fc51[m V5.2.1 - Reverted UV Files (Fixed #679)
+[33m4e893480[m V5.2.1 - Update Bare Route + Minor Fixes + Formatted
+[33me0f78de8[m V5.2.1 - Added Cors
+[33m75253373[m V5.2.1 - Moved Functions
+[33m730381c7[m V5.2.1 - Bump file versions
+[33mae07edfa[m V5.2.1 - Downgraded UV + Load URL Faster
+[33m8f3483eb[m V5.2.1 - Fix Local Games #677
+[33maaced60a[m V5.2.1 - Prettier Config + Removed Config Options
+[33m58723689[m V5.2.1 - Changed ads location + Formatted
+[33m5fa0229e[m V5.2.1 - Fixed Issue When Hiding Tabs + Bumped Ads File Version + Formatted
+[33m4e6ca85d[m V5.2.1 - Correct Last Updated Date
+[33m5a9e386b[m V5.2.1 - Moved UV Location + Bump File Versions + Minor Changes + Formatted
+[33mae5bd9ff[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33mc294e658[m V5.2.1 - Bump file versions
+[33mdff6878f[m V5.2.1 - Fix Typo
+[33me10f6dea[m V5.2.1 - Bumped file versions + Moved Ad Location + Formatted
+[33mf3beb08b[m Merge pull request #669 from IncognitoTGT/main
+[33m167b4c79[m wisp sapport
+[33m6ec5b5d5[m resolving conflict
+[33m27c0d708[m V5.2.1 - Fixing image location for DL4
+[33m5e4e133f[m V5.2.1 - Fixd styling on apps with errors + Formmated
+[33mf45a5c69[m V5.2.1 - Fixed styling on apps with errors + Formatted
+[33mac2b8c10[m Merge pull request #665 from bruhwhyamiso-templates/main
+[33m1bf468f3[m webp
+[33m6acd9191[m V5.2.1 - Bug Fixes For Tabs + Formatted
+[33m5f107c3a[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m705db452[m V5.2.1 - Changed File Names + Swapped Duck Life to Local Instead of Proxied + Formatted
+[33m24a8502c[m V5.2.1 - Fixed Last Updated Date
+[33m20ece227[m V5.2.1 - Fixed Last Updated Date & Site Version in Settings
+[33m80b14288[m V5.2.1 - Fixed the first tab from opening two iframes instead of one.
+[33ma4529937[m V5.2.1 - Updated partial error warning + Corrected Last Updated Date in Settings + Formatted
+[33ma5562f3f[m V5.2.1 - Added option to hide tabs on the proxy page + Formatted
+[33m8f2ad25b[m[33m ([m[1;33mtag: v5.2[m[33m)[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33mafb443ed[m V5.2 - Merged Tabs & Proxy Page + Formatted + Fixed Dynamic
+[33m70cc6601[m Merge pull request #660 from airtag8892/upstream
+[33m928935da[m Merge branch 'UseInterstellar:main' into upstream
+[33m5f186380[m Merge pull request #657 from bruhwhyamiso-templates/main
+[33m8f5f0671[m webp
+[33m39979671[m Merge pull request #654 from UseInterstellar/imgbot
+[33mdbd638a4[m [ImgBot] Optimize images
+[33m92e92904[m Added images for #652 + added a default game icon
+[33m5a48ee0d[m Merge pull request #652 from WatchGamingVideos/patch-2
+[33m61007373[m Made some clauses easier to read and understand
+[33m273fece1[m Minify JSON
+[33mcec20acb[m Merge pull request #653 from codergautam/patch-1
+[33m5d618d70[m Add image
+[33mcd2f79a8[m Update g.json
+[33m62434eb2[m More Apps
+[33m75e2531f[m Merge pull request #649 from UseInterstellar/imgbot
+[33meeb99883[m [ImgBot] Optimize images
+[33mfc97e810[m Update Interstellar Branding
+[33m18d56e9b[m Removed Background
+[33m693677e8[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m10d0312d[m Add logo for readme
+[33m8b3fed10[m Merge pull request #646 from UseInterstellar/imgbot
+[33me62751b6[m [ImgBot] Optimize images
+[33macaaf871[m Add images for #645
+[33mbc9123eb[m Merged #645 (Needs images added still)
+[33m2963894c[m Added Tons Of Apps
+[33m9baac9ca[m Fixed Gartic Phone
+[33m0cfd17ed[m Merge pull request #639 from skyy-codes/main
+[33m6ed4beec[m Add gartic phone icon
+[33m1127dd93[m forgot to add photo type for gartic phone
+[33ma0a303fa[m add gartic phone
+[33m8019c9cf[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m5c3c7f84[m Fix YouTube not working (#634)
+[33m5742eb09[m Merge pull request #632 from 3kho/main
+[33ma7e50d16[m Merge pull request #633 from UseInterstellar/revert-631-patch-1
+[33m3149601d[m Revert "Added another feature to README"
+[33mbbd67e20[m Merge pull request #631 from interstellarforker/patch-1
+[33m617a11d9[m Optimizations and cleaning
+[33m271aa2f3[m Optimizations and cleaning
+[33m6a4acb35[m README Grammar updates
+[33m501416b2[m Add Favicon in ico format
+[33mef3fdc4e[m Optimizations and cleaning
+[33m9fc974fd[m Added another feature to README
+[33m229b5c09[m Fixed Note
+[33m89590b87[m Re-add minifying JSON
+[33m3a1d1171[m Fixed ads
+[33m5e1a6f0d[m Fixed ads + Added error to app
+[33mc095cabe[m Bump file versions
+[33m6da7490b[m Re-add wallpaper and favicons
+[33me2be37c7[m Merge pull request #627 from bruhwhyamiso-templates/main
+[33m2299d5d5[m change all icons to webp
+[33mff854e54[m Merge pull request #626 from UseInterstellar/imgbot
+[33m631e8398[m [ImgBot] Optimize images
+[33mea57eaa4[m Added games & apps
+[33m37383fb4[m Fixed ads
+[33m3b41966d[m Changed ads link
+[33mf96354b9[m Update Features
+[33ma9230873[m Fixed changes in #620
+[33ma296e935[m Merge pull request #620 from crypticclippedu/codespace-potential-garbanzo-7v9jx6pw79gp2x5pj
+[33m30221ef6[m Pending changes exported from your codespace
+[33m5e409a22[m Initial commit
+[33maf8f121b[m Fixed error handling
+[33m0fa4aadf[m Remove error logging + Add robots.txt
+[33m6e2f604e[m Added logging on error
+[33m9a026bcb[m Removed TOS until it's finished.
+[33m4ea4a722[m Merge pull request #610 from chaosleader/main
+[33m0068c613[m Merge pull request #609 from airtag8892/upstream
+[33m564a72a1[m ran the format command and updated version numbers
+[33m8919e5d5[m Merge branch 'main' of https://github.com/chaosleader/Interstellar
+[33m5a38481d[m added support for multiple keystrokes on the panic key
+[33m10ade76b[m made the option to open in about:blank a switch
+[33m1662d622[m make the custom cloak persistant
+[33m323cdc93[m added reset cloak button
+[33m213d0d12[m refactored the tab cloak to store the options a JSON object
+[33m93ebbd2f[m refactored the tab cloak to store the options a JSON object
+[33mdad47597[m fixed a.json and a.min.json
+[33m5fef37db[m Merge pull request #608 from airtag8892/upstream
+[33m9c12c9c1[m Update settings.html
+[33mc0e5507d[m Added "DO NOT REMOVE" note to google analytics
+[33m1fdfdd34[m Merge pull request #607 from airtag8892/upstream
+[33ma97b1c8c[m remove useless icon
+[33m40ccdfe9[m im actually slow
+[33mf67332e0[m gamer
+[33mc03d61b2[m Merge pull request #606 from airtag8892/upstream
+[33mb27f6e28[m Merge branch 'upstream' of https://github.com/airtag8892/interstellar into upstream
+[33meae29e8f[m Merge pull request #605 from InterstellarNetwork/imgbot
+[33md667881e[m Merge pull request #604 from InterstellarNetwork/revert-593-main
+[33maf426d9f[m [ImgBot] Optimize images
+[33mf65abf89[m Revert "delete useless images"
+[33m7d3f5575[m Merge pull request #593 from bruhwhyamiso-templates/main
+[33ma11ab715[m Merge pull request #602 from natleef/main
+[33m4a2e443f[m Update a.min.json
+[33md3207110[m Update a.json
+[33m6a678794[m Add files via upload
+[33m12b1858e[m Update g.min.json
+[33m33f3a677[m Update g.json
+[33m4378845d[m Add files via upload
+[33m1712211a[m Update a.min.json
+[33mc9541290[m Update a.json
+[33m9479a5cb[m Add files via upload
+[33m0b5adbe8[m Added a clause in the privacy policy that allows the official Interstellar server operator to comply with legal data requests, if ever needed.
+[33mf9e17d46[m add steam webpage
+[33me4ca3c54[m add pranx.com
+[33me3f0dc4c[m last updated
+[33m0f2f342d[m corrected third party ad statement
+[33m5467792c[m edit
+[33mc6c3f228[m privacy policy & tos bc people think interstellar is selling user data !!
+[33m1c396038[m Updated error messages
+[33md4e38c4a[m Added Games & Apps from Google Form
+[33ma024cc49[m Bumped file versions
+[33m8f3ff5d2[m Moved particles, Added more tab cloaks, Removed scroll bar in settings, Formatted
+[33m61a77422[m Add [NEW] tag to request form
+[33mf4e664ac[m Changed last updated date
+[33m954d8ddd[m Converted navbar to js, updated the request form link, and formatted
+[33m4195daeb[m Updated error for now.gg apps (#588 #577 #552 #582) + Formatted
+[33me38a358b[m Removed eslint
+[33m2ddebf5b[m Added error for now.gg apps (#588 #577 #552 #582)
+[33mf3c91c97[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m9acd9aae[m Removed disabling analytics
+[33m90fdaa3c[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33mfbb8871c[m Updated routes
+[33mbe648c0e[m Added a warning to not include personal information in bug reports
+[33ma04b1cc1[m delete useless images
+[33md98e1f63[m Merge pull request #589 from InterstellarNetwork/dependabot/npm_and_yarn/eslint-9.0.0
+[33m1bdfa1ce[m Bump eslint from 8.57.0 to 9.0.0
+[33m3db127bd[m Fixed Firefox Issue (#586)
+[33mc040d86a[m Bump last updated date
+[33m1ffd0b9c[m Bump file version
+[33m5fe6fa8e[m Merge pull request #587 from bruhwhyamiso-templates/main
+[33m10a03412[m oops
+[33mbc9d4894[m delete
+[33m08bc54f4[m delete useless images
+[33m7dd094fa[m useless images
+[33m6b465730[m Fixed Interstellar not working on Firefox (#586)
+[33m77f80b9c[m Merge pull request #585 from bruhwhyamiso-templates/main
+[33m96aa41ae[m delete excess icons/images
+[33ma9c7e585[m Fix user count
+[33m30e1eb42[m Server Deployment
+[33ma55caa61[m changed all icons to webp
+[33mfdc81242[m Fix last updated to show proper date
+[33m0c75746e[m Fix Vercel
+[33mebde4428[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33mf63f1709[m Add Invidious
+[33m9135fe86[m Merge pull request #579 from natleef/main
+[33m43ec76e6[m Add option to disable analytics
+[33mf5da8fc8[m Update a.min.json
+[33md09cc06b[m Update a.json
+[33m059d23a3[m Add files via upload
+[33mf63f14e7[m Delete static/assets/media/icons/vercel.webp
+[33mf968f5cc[m Update a.min.json
+[33m19427f1d[m Add files via upload
+[33m54127c67[m Update a.json
+[33m72d6024a[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33mc1cdc6e6[m Put the correct json file for games
+[33m39b061a2[m Merge pull request #576 from InterstellarNetwork/imgbot
+[33m23f99636[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m43fa1abf[m Added Custom apps/games
+[33m16466f1e[m [ImgBot] Optimize images
+[33medb45ff9[m Merge pull request #574 from airtag8892/upstream
+[33me067d2c4[m added more tab cloaks and fixed minga tab cloak, bumped last updated to today
+[33m99a4641a[m Formatted with Prettier
+[33m6d704925[m Update user count
+[33m9e5b5164[m Apply nowgg fix when in about:blank (#552)
+[33m80591abb[m Merge pull request #571 from usernotfound8/main
+[33m41f296eb[m Added Minga as an option for tab cloaking
+[33me72bcd03[m Added Minga as an option
+[33mef1cd0b6[m Add files via upload
+[33m91d83d5d[m Added more local games + made adding local games easier
+[33mbdf75b05[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m124a425a[m Merge local games route + Added web retro locally (#429)
+[33m1a194c95[m Merge pull request #569 from InterstellarNetwork/dependabot/npm_and_yarn/express-4.19.2
+[33m3cb377ec[m Bump express from 4.19.1 to 4.19.2
+[33m1f863774[m Revert Ads
+[33m84c1b507[m Update Ads Pt. 2
+[33m6d1c18c2[m Update Ads
+[33mbce91e55[m Bumped File Versions + Last Updated
+[33mc5648bfd[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m13f28caa[m Added a message saying the now.gg fix has been applied (#552 & #564)
+[33m2254a050[m Merge pull request #563 from natleef/main
+[33m8099e0e4[m Update g.min.json
+[33mad53ba9a[m Update g.json
+[33m4da04d00[m Add files via upload
+[33m2cc04530[m Temporarily fix geforce while working on a better fix.
+[33m777f9ca6[m Bump file versions
+[33m75902703[m Merge pull request #562 from airtag8892/upstream
+[33m8a963a52[m Merge branch 'InterstellarNetwork:main' into upstream
+[33mab89bb98[m added a few tab cloaks people have been requesting + added discord link in site info
+[33m6617cac9[m Fix Tab Cloaker not working + Bump File Versions
+[33mbbd56194[m Bump file version
+[33md1b40d75[m Remove error message and remove nowgg.nl
+[33mb1f2c837[m Fix Vuln
+[33mf9bbe11d[m Properly check the value for the bypass (#552)
+[33m02b102bf[m Change last updated to today
+[33mf0ad57a3[m Bump File Version
+[33mf9aac29d[m Now.GG Proxy Block Fix (#552)
+[33m337350f0[m Update README.md
+[33m7286103d[m Merge pull request #559 from airtag8892/upstream
+[33mb3204d49[m add riddle school 5
+[33m3d13da30[m add riddle school 4
+[33mff237250[m add riddle school 3
+[33m8b3f3462[m add temple of boom
+[33m8bab7b3c[m add taming.io broken on proxy message + bumped last updated date to march 21 2024
+[33m7bfbfd18[m add guilded.gg (who actually uses guilded bro :sob:)
+[33mdf7cf4a1[m Removed package lock from gitignore to simplify koyeb deployment
+[33m7893d267[m Merge pull request #556 from EdwardDK/main
+[33mdbfb4a14[m Bumped file versions to update bare server route in cache
+[33m93301f5d[m Add files via upload
+[33m431f2f3c[m Bump file versions + Revert site version
+[33mf1d263a0[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33mbb4d1ed2[m Fix Settings & Nav on Mobile
+[33mabdb16cd[m Merge pull request #551 from usernotfound8/main
+[33mc33c263a[m Merge pull request #550 from InterstellarNetwork/imgbot
+[33md0964a0d[m [ImgBot] Optimize images
+[33mb78e7a14[m Fixed grammar in settings.html
+[33m394a2c47[m Changed last updated
+[33m3052c0ec[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33mf9192486[m Changed Bare Server Route
+[33md2928d3c[m Merge pull request #546 from airtag8892/upstream
+[33mebf00bae[m bumped last updated date to march 17th 2024
+[33m30329506[m add stabfish.io
+[33mb9e2cfde[m add newgrounds
+[33m7a4eca3e[m Add error message to android games/apps
+[33md3a4fb81[m Added version to settings page, Bumped version to 5.1.5
+[33m789b5868[m Removed UA Detection
+[33m588be2ca[m Added eslint + Formatted
+[33m9fa108cd[m Fixed Dynamic being defaulted after choosing ultraviolet
+[33mf38d515e[m Fixed Dynamic being defaulted after choosig ultraviolet
+[33m8f572316[m Moved background location, Removed pointless code, Formatted
+[33m12fda3dd[m Custom Search Engine in Settings + Formatted
+[33me6131a7c[m Fix Dynamic being automatically set when not using iOS
+[33mce6b14f9[m Formatted
+[33md33177b3[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m09697d47[m Dynamic by default if using iOS
+[33ma2491650[m Merge pull request #519 from bruhwhyamiso-templates/main
+[33mc52e4dd6[m Update Dockerfile
+[33m51ee001e[m Remove the need for minifying files
+[33ma72a3942[m Added Dynamic + Formatted
+[33meb376a3a[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m76a77da2[m Bump Bare Version to v2.0.3 (https://github.com/InterstellarNetwork/Interstellar/security/dependabot/1)
+[33mfb7a9ca2[m Merge pull request #513 from airtag8892/main
+[33m05cb1dfb[m added a few games, bumped file version
+[33mfe53e28d[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33mcf66ec74[m Reverted Ads + Formatted
+[33mf5fcded8[m Minor README tweaks
+[33md4dd9b84[m Merge pull request #510 from InterstellarNetwork/MadjikDotPng-patch-2
+[33m051d4b5f[m Minor README tweaks
+[33m4110f4ac[m Fixed Iframes being cropped (#504)
+[33mc54061b5[m Revert Bare Version to 2.0.1, Fix Invisible Ads, Formatted
+[33m1329b20d[m Fixed Bare Server Bug + Added X Frame Options Back
+[33m379bbdbc[m Formatted + Added Author in package.json
+[33m51176a63[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m5af53499[m Remove X Frame Options
+[33m04bbef39[m Merge pull request #495 from bruhwhyamiso-templates/main
+[33mf7394952[m Merge pull request #494 from IncognitoTGT/patch-1
+[33m577631d5[m Update Express to v4.18.3
+[33mdd1fe973[m Merge pull request #1 from IncognitoTGT/patch-2
+[33me5dd7b05[m pnpm for codespaces
+[33mfc1c90e5[m Update package.json
+[33m6aba5013[m Fixed Iframe Issue + Formatted
+[33m2c9fef71[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m044eaecf[m Formatted with Prettier
+[33mcf94a31f[m Change Javascript Minifier Link
+[33m9cdd3afa[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m43600dac[m Prevent blocker from closing your tab when in about:blank
+[33me0979db1[m Update CONTRIBUTING.md
+[33mae938a9a[m Remove Routes For Local Games + Fixed Games Searchbar + Formatted
+[33m565e2250[m Fix Error
+[33m3e9b46c4[m Minify + Format
+[33m2345ed0c[m Formatted
+[33m4baacb2e[m Fix Vuln + Added More Splash Texts + Minify + Formatted
+[33m2f79567e[m Remove unused file
+[33m56ec30c8[m Removed Banner Ads + Removed Monetag Verification
+[33mad40db31[m Monetag Verification
+[33m06a06296[m Fix Ads Not Showing Properly
+[33mf306e414[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33mb74ef241[m Make Apps/Games use JSON + Minified + Formatted With Prettier
+[33mf951f5b7[m Bumped Version to 5.1.4
+[33m60dbed4d[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33mc86640ab[m Added Option to Remove Ads, Cleaned Up Code, Formatted with Prettier
+[33m28dd5ade[m Merge pull request #490 from airtag8892/main
+[33m9de72d56[m Update README.md
+[33m1a17f06c[m Fixed Codespace Deployment
+[33mfe5fa19c[m Fixed Ads (WIP)
+[33mf3d9f6a8[m Formatted + Added Ads (WIP)
+[33m47d2c782[m Ads (Test)
+[33m452a3e2f[m Fixed Local Games
+[33m1c9429fc[m Fixed XSS Vuln
+[33m6eeeea96[m Fixed Window Popout Button (#468)
+[33mc57ec0af[m Added Window Popout Button (#468) + Formatted
+[33m484d1df4[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33meb596ba8[m Fixed XSS Vuln + Formatted
+[33m2592a5f8[m Create dependabot.yml
+[33m695ef87c[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33md970e104[m Fixed XSS Vuln, Formatted with Prettier, Bumped File Versions
+[33m46f4971d[m Create CONTRIBUTING.md
+[33mf5f7c4cb[m Merge pull request #467 from InterstellarNetwork/Update-README
+[33mc4890c12[m Merge pull request #470 from InterstellarNetwork/imgbot
+[33mb3d5473b[m [ImgBot] Optimize images
+[33m61139b6f[m Update README.md
+[33m0d97f346[m Merge pull request #464 from slimepointe/main
+[33m24fad654[m Update README.md
+[33mb03b78fc[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m843ff914[m Decode local games properly
+[33m29785742[m Merge pull request #460 from airtag8892/main
+[33m1caf174b[m add deal or no deal
+[33mea8ce139[m add google baseball
+[33mc01ef43d[m add doodle jump
+[33mbb7246c5[m add rainbow tower
+[33m329926f7[m bump file version
+[33mc9fce309[m add madalin stunt cars series
+[33m119dd18e[m add deadshot.io
+[33mde638440[m change "5 million users" splash text to "7 million users" to match readme
+[33m2689b87c[m Fixed config options, made password protection work with other options.
+[33mad90865d[m Updates user number
+[33mc258ca06[m Bump file version
+[33mca4d858c[m Formatted with Prettier
+[33mcd8aefc0[m Merge Home Script + Remove Input:Focus + Added back Input box url
+[33mb6909b2b[m Bump file version
+[33m460e963c[m Merge pull request #450 from InterstellarNetwork/Homepage
+[33m87d2dfe0[m Merge branch 'main' into Homepage
+[33mf3df0d03[m Homepage and Navbar Update
+[33m499bb792[m Homepage and Navbar Update
+[33mc2ecd0c0[m bump file version
+[33m371ee254[m Merge pull request #449 from airtag8892/main
+[33m46d55788[m add helix jump
+[33m66481485[m add the impossible quiz (i thought we already had this added??)
+[33mfc9150dd[m chat i am a little stupid
+[33m996380e7[m add big tower tiny square
+[33mc7150749[m add wings.io and skribbl.io
+[33m9f851198[m add digdig.io
+[33mce5407da[m add this is sand
+[33m2cf63a34[m add lostgamer.io
+[33m391dcc76[m add earn to die 2012 part 2
+[33me94cca9e[m add stickman archero fight and stomped.io
+[33m979e8b9f[m add age of war
+[33m821b175e[m Added more config options, Formatted with Prettier, Added Gemini
+[33md56cf611[m Fix Local Games
+[33m95891df2[m Fixed Search Bar + Bigger Nav
+[33mb844f4f7[m Merge pull request #442 from MadjikDotPng/FixNavbar
+[33m515628e0[m Overhauled Navbar, added searchbar.
+[33m06dd3282[m Security
+[33mb84ed62c[m Security
+[33m68acb02c[m Edit
+[33m7eee270a[m Moved home icon
+[33mdb7b3ea4[m Cache
+[33m918e557d[m Cache
+[33m597e6285[m Cache
+[33m1dbd4922[m Merge pull request #441 from IncognitoTGT/main
+[33m208928e5[m css
+[33mf1126ac3[m Cache
+[33m6106b95a[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m27ea27cb[m Made Topbar smaller + Hidden on fullscreen
+[33m4921e96e[m Bump version to 5.1.2
+[33m8c8fa910[m Update GoPage path
+[33ma65012aa[m Cache
+[33mfa01f916[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33mff67d3aa[m GoPage rework + Navbar update + Formatted with Prettier
+[33m7537b5ed[m Merge pull request #437 from IncognitoTGT/main
+[33m61d84556[m added pnpm-lock to gitignore
+[33mf3f62ebc[m Merge pull request #435 from IncognitoTGT/main
+[33m3f6a85bb[m made selecting port easier
+[33m3014c238[m Changed port back to 8080
+[33m32f1a3c8[m Merge pull request #426 from bruhwhyamiso-templates/main
+[33mf14027d9[m Update Pettier Version to 3.2.5
+[33mba018303[m Merge pull request #423 from InterstellarNetwork/imgbot
+[33m57880d79[m [ImgBot] Optimize images
+[33ma765ab10[m cache
+[33mfa4fa4e3[m Merge pull request #421 from bruhwhyamisobad/main
+[33m6de53c96[m Rename apple-touch-icon.png to movie-web.webp
+[33m0cd2297a[m Delete static/assets/media/icons/movie-web.webp
+[33mff19702c[m Add files via upload
+[33mf49a28b5[m Merge pull request #420 from bruhwhyamiso-templates/main
+[33m88f82acc[m Movie-web webp
+[33mc4da0bfd[m Rename apple-touch-icon.webp to movie-web.webp
+[33m2b39c162[m Add movie-web webp
+[33mbb7b0ff6[m Fix Fnaf 2 (Scratch) icon
+[33m45fe1771[m Fix Movie Web icon
+[33m96c3a9cc[m Converted all icons to webp
+[33m09d12d6e[m Converted all icons to webp
+[33m6b9cb5d9[m Added analytics to proxy page
+[33m97d1a553[m Merged Scripts + Formatted
+[33m72201b2e[m Extra Tab Cloaking Options
+[33m2ef6222a[m Merge pull request #417 from airtag8892/upstream
+[33m7b6c58cf[m add starblast.io
+[33mf7c03663[m add csgo parkour
+[33m88e7c81e[m add bandit.rip
+[33ma2e2aef9[m add mk48.io
+[33m5f0e53f4[m add temu
+[33mbf11e6e5[m EC Singleplayer Fix
+[33ma84157db[m EC Singleplayer Fix
+[33m154b1ee7[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m484c434b[m Updated EC + Removed Games from Apps Page
+[33m700b4f24[m Removed deploy to render button
+[33m224a945d[m Merge pull request #416 from InterstellarNetwork/Background
+[33m762ca87b[m Default Background Addition
+[33m42d33d9d[m Merge pull request #403 from airtag8892/upstream
+[33mcfe06522[m add addicting games
+[33m55c1abd4[m add arras.io
+[33m5248bdaf[m add deeeep.io
+[33mf0e3fd33[m add tyran.io
+[33mdbbf944d[m add jelly mario
+[33m8a98c1c2[m add parkour block 3d
+[33m360b10fb[m add buckshot roulette
+[33m5db5b29d[m add madden nfl 24
+[33mc05b77a3[m added games
+[33m7122f92a[m Fixed 3 Slices + Added Getaway Shootout
+[33m66a242fc[m CSS Update, Removed Broken Themes
+[33mb9e1092c[m Removed Footer (Lowkey Pointless)
+[33ma5c701fb[m Fix Cache
+[33m25f92ab7[m Added Eaglercraft
+[33m1164ee74[m Simplied Code + Formatted
+[33m09c1894a[m Updated Panic Key + Fix A:B Cloaking
+[33mafaa7fd0[m Merge pull request #396 from astralevolution/main
+[33mb51674bb[m ab on by default
+[33m91e2c458[m Typo
+[33m5fd3d30d[m ab cloaking able to be disabled in settings
+[33m3dd997e4[m option to disable ab cloaking in settings
+[33m6acf2326[m Bump package version to 5.1.1
+[33ma5c148fd[m Merge pull request #394 from InterstellarNetwork/revert-393-patch-1
+[33m45e12d0a[m Revert "Fix Now.GG alignment issue"
+[33mcf6423cf[m Merge pull request #393 from DerpmanDev/patch-1
+[33me57d244e[m Fix Now.GG alignment issue
+[33m9ee74012[m Merge pull request #391 from InterstellarNetwork/imgbot
+[33m4697e78d[m [ImgBot] Optimize images
+[33mec7262a1[m Merge pull request #390 from airtag8892/main
+[33ma571f0f0[m added more now.gg stuff
+[33m708ea75a[m Added Alternative Steps for Codespaces
+[33m276c8b08[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m6300019e[m Fixed UV Revert
+[33m7151273d[m Merge pull request #388 from InterstellarNetwork/imgbot
+[33m19450661[m [ImgBot] Optimize images
+[33mbdd4b076[m Downgraded UV
+[33m8ea7394b[m Merge pull request #387 from airtag8892/main
+[33mdc5c2edc[m added a few nowgg games
+[33m50107d90[m Update README.md
+[33m1e595142[m Merge pull request #385 from bruhwhyamiso-templates/main
+[33m076ce1a3[m Update Prettier to v3.2.4
+[33m49bf882d[m Merge pull request #384 from IncognitoTGT/main
+[33m5e50fe01[m Merge branch 'main' into main
+[33ma763e4c1[m Formatted with Prettier
+[33m7882544f[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m6185d972[m Now.GG Fix + Minor Bug Fix + Added NowGG.me
+[33mbc21d048[m fix: oops forgot to delete uv repo
+[33mc69ced1e[m feat: update uv to 1.0.11
+[33md8dbd1e3[m fix(express): password protection with username
+[33m486c9417[m Merge pull request #366 from StealthScript/main
+[33m568d4d4c[m Fixed Roblox
+[33m3ce83d90[m Fixed Cache
+[33m3ff78c91[m Fixed Roblox
+[33ma654b942[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33mff648827[m Now.GG Fix
+[33m89ba1834[m Update Codespace Tutorial
+[33m1bc12452[m Revert to original versions
+[33m6240259a[m Update npm and node versions
+[33m341430b1[m Update npm and node versions
+[33m7d17cd7d[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33mb34d89c4[m Fixed an issue with the favicon not showing in a:b
+[33m264ede07[m Merge pull request #373 from bruhwhyamiso-templates/main
+[33mcf989c49[m Merge pull request #374 from airtag8892/main
+[33mb01e45eb[m roblox now.gg !
+[33mf0602805[m [ImgBot] Optimize images
+[33m99c0980e[m Fixed Roblox
+[33ma34140f5[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33mb8184901[m Fixed games error
+[33m8902e988[m Merge pull request #368 from airtag8892/main
+[33ma38c3f30[m special!!
+[33m48740d25[m Merge pull request #367 from airtag8892/main
+[33mf07ae530[m added 5 fireboy and watergirl games
+[33m3d9e0c05[m oops
+[33m42f67ae5[m oops
+[33me07f7afc[m oops
+[33me4b72929[m Merge branch 'main' of https://github.com/StealthScript/Interstellar
+[33m1e86b7e1[m password protection
+[33md3ab7a1e[m Merge pull request #358 from AnnotateHQ/remove-uv-dep-2
+[33m600e6a6e[m Merge pull request #365 from bruhwhyamisobad/main
+[33mcd565f88[m Update prettier to 3.2.1
+[33m6468a159[m Merge pull request #362 from InAWhimsicalManner/main
+[33mdd7be928[m added games
+[33m52d2c8bc[m Minify UV files
+[33m50a3781d[m Formatted with prettier
+[33mf08a9ef5[m remove UV dep
+[33md069b3a8[m Merge pull request #357 from ly-nxs/patch-1
+[33m5a98a0d0[m Update g.js
+[33mae90c644[m Added security headers + fixed go.html
+[33me232ac44[m CSS Change + Ignore .hintrc
+[33mfe91a6de[m Fixed formatting command
+[33m1610b580[m Formatted with Prettier
+[33ma932bd82[m Removed pointless code from index.js
+[33md09c7a1c[m Updated Tabs Route
+[33m57193704[m Stop Caching
+[33m0aea5de5[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m8955bbf9[m Simplify Routes
+[33m0b067cc6[m Update issue templates
+[33m73b462c3[m Update issue templates
+[33m9ca55352[m Update issue templates
+[33m30f21ef0[m Simplifed CSS + Fixed Go.Html
+[33m2cdacba3[m Added Cashapp
+[33ma9bbb00d[m Updated number of users in 2023
+[33mece94db7[m Update README.md
+[33maa3b04c3[m Simplified README
+[33m01855154[m Simplified Routes
+[33m3836257f[m Merge pull request #349 from airtag8892/main
+[33m7d397606[m added 2 games - 3 slices, snow rider 3d
+[33m94cb50b7[m Removed Ads
+[33m52c00ed4[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33mdebb2892[m Added Ads
+[33ma732ad77[m Merge pull request #347 from StealthScript/main
+[33m25fa201e[m Merge branch 'InterstellarNetwork:main' into main
+[33maa194986[m very mod catppuccin themes
+[33m94c17842[m whar
+[33me1aab46f[m Update README.md
+[33m53c572fa[m Merge pull request #345 from InterstellarNetwork/snyk-fix-72940bbc5f6b25c61adaaa3d57e32488
+[33m0df8101e[m fix: Dockerfile to reduce vulnerabilities
+[33mbf2924fe[m Merge pull request #340 from VillainsRule/heroku-fix
+[33mfa35ed5b[m make heroku compatible with IN; closed #319
+[33mafd693de[m Merge pull request #338 from epicisgood/main
+[33m9ce1dd57[m Delete .github/workflows/docker-image.yml
+[33m23941e59[m Canvas claok
+[33m9a4a023b[m Merge branch 'InterstellarNetwork:main' into main
+[33m6697a9e8[m Merge pull request #331 from StealthScript/main
+[33mdea86527[m Merge pull request #333 from VillainsRule/about-blank-improver
+[33m3514efb5[m Removed Arc
+[33m2ca07254[m Added arc
+[33m22a299d6[m Create docker-image.yml
+[33mf612e525[m illegal return statement my ***
+[33m60155bbf[m Redo iframe opening
+[33m23dabe82[m Update README.md
+[33m528a7c21[m Update README.md
+[33mac58deda[m Update README.md
+[33m0d9cc2a8[m Update index.js
+[33md99b39b0[m Merge pull request #329 from VillainsRule/customize-blank-redirect
+[33m29d3d887[m add note about panic link in settings
+[33mc2310227[m use the panic link instead of nasa.gov on about:blank
+[33m4120ca25[m Merge pull request #326 from StealthScript/main
+[33mb9e1f186[m Added inspect feature to readme
+[33ma58a7091[m Implemented a suggestion
+[33m72b297a0[m Implemented one of villainsrule 's suggestions
+[33m05f5965b[m Added dedicated icon for tabs view, so now it completly works
+[33m027135cc[m Merge branch 'InterstellarNetwork:main' into main
+[33mae3cf87a[m Added nice icon for eruda, it now works in tab view too
+[33m0899fb4d[m Merge pull request #325 from InterstellarNetwork/imgbot
+[33mf767ecd9[m [ImgBot] Optimize images
+[33m13bfc6b9[m Doesn't work, pushing so that I can work on this @ school
+[33mb4616964[m Merge pull request #323 from StealthScript/main
+[33m0130e308[m Fix Caching
+[33m85dcf609[m Added Amazon Luna
+[33m3dc72ba6[m Merge branch 'main' into main
+[33m1d781d9d[m Merge pull request #321 from Charonum/main
+[33m91b62f3c[m CSS Update + Added more tab cloaking options.
+[33mdd0677d7[m Update go.html
+[33m4f2c089b[m Update tabs.js
+[33mc9bcbd45[m Update tabs.js
+[33m796941cf[m Got Eruda working
+[33mef1b5b89[m ughhh
+[33m85907dc1[m Update tabs.js
+[33mbad5b6a7[m Update tabs.html
+[33mba582571[m Update go.html
+[33m5c6a06fb[m Add package-lock.json to gitignore
+[33m26459d05[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m0f31b4b2[m Added Now.GG Alternative.
+[33m04b5a0e3[m Remove package-lock.json
+[33m6df0a970[m Update Version to v5.1
+[33mab5b0689[m Codebase Cleanup + Css Update
+[33mef631d2d[m Codebase Cleanup + Css Update
+[33m0bd9fa60[m Codebase Cleanup + Css Update
+[33m5ef5e117[m Merge pull request #310 from StealthScript/main
+[33m92966652[m Moved fullscreen button so it makes more sense
+[33m1c42f61a[m Turns out css wasn't hard  💀
+[33m81ef3549[m Merge branch 'main' into main
+[33m70bb4134[m Css Update #317
+[33m2a181444[m CSS Update
+[33m6497c2fa[m Fix Ultraviolet
+[33m8aaaa2cf[m Fixed typos and added notice that Replit will be paid nest year.
+[33m4a97e227[m Merge branch 'main' of https://github.com/StealthScript/Interstellar
+[33m8259a71f[m Revert Changes
+[33ma3f7f70b[m Change Bare Route
+[33ma4ad0fd3[m Change Bare Route
+[33m71bb74e9[m Added the Forward/Back buttons
+[33m0be6fdc5[m Fixed Searchbar CSS
+[33m9571f76c[m Updated Searchbar on Home Page
+[33m3b9bf83a[m Update Bare Server to v2.0.1
+[33mfaee3d7b[m Merge pull request #297 from IncognitoTGT/main
+[33mfb259fd4[m Added Codespace tutorial
+[33m1ab9ffc1[m Merge pull request #295 from VillainsRule/parappa-the-rapper
+[33md5d6d312[m Add Parappa The Rapper | closes #266
+[33m569e5fac[m Merge pull request #294 from VillainsRule/patch-1
+[33m80d06415[m Implement Clickoff Hiding | closes #280
+[33mf7a78c6a[m Prevent Caching (Fix ChatGPT)
+[33me686fea3[m Merge pull request #284 from bruhwhyamiso-templates/main
+[33m2186e5a6[m Merge pull request #282 from tristandevs/patch-2
+[33mf3bed29a[m feat: upgrade prettier from 2.8.8 to 3.0.3
+[33mf723a677[m Fix ChatGPT
+[33m89d4f961[m Fixed Roblox
+[33m75186926[m Now.GG + Roblox
+[33m8a81997e[m Removed Ads
+[33m6cf98cc5[m Added & Fixed Ads.
+[33m8974d36a[m Fixed Apps & Games page
+[33m1a1d2571[m Fixed Nav Bar
+[33m5e300a59[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m6965d195[m Change Script Names + Removed Ads
+[33mae34b27c[m Removed Ads.
+[33md0b54b4f[m Fixed Ads.
+[33mae13210d[m Fix Tab Name
+[33m12f1e7ea[m Fix Ads
+[33mdeb3626b[m Added Ads.
+[33m23cba1bf[m Fix Tabs
+[33m13da8198[m Fixed CSS
+[33m023c0e52[m Updated Routes
+[33mbe4725f8[m 🚀 | Fix CSS
+[33mb6c23b25[m 🚀 | Merged CSS
+[33ma04da96b[m 🚀 | Merged CSS
+[33mee7d23f1[m discord a meanie grr #271
+[33m2db269c2[m Update README.md
+[33mc598dcd6[m 🚀 | Added lots of themes.
+[33m34604670[m 🚀 | Added lots of themes.
+[33m389a6d72[m 🚀 | Remade Light/Dark Themes.
+[33m64bd0f1a[m  🚀 | #268 (Change Movie Site)
+[33me0eb1b60[m  🚀 | v5.0.2 (Upgrade Node Version)
+[33me8113d9a[m Merge branch 'InterstellarNetwork:main' into main
+[33md045abdb[m 🚀 | v5.0.0
+[33m28da989e[m 🚀 | v5.0.0
+[33m7c787c2e[m 🚀 | v5.0.0
+[33m9c37b75c[m 🚀 | v5.0.0
+[33m76dc0f2e[m 🚀 | v5.0.0
+[33m0373627b[m 🚀 | v5.0.0
+[33mdf8dbc7c[m 🚀 | v5.0.0
+[33mac4bb345[m 🚀 | v5.0.0
+[33m7c2f48ad[m 🚀 | v5.0.0
+[33mf3b8b4dd[m 🚀 | v5.0.0
+[33m8235a76b[m 🚀 | v5.0.2
+[33m1791b897[m 🚀 | v5.0.1
+[33mf577de0e[m better movie site
+[33mde7d4161[m 🚀 | v5.0.1 (Changed Repo Name)
+[33mabbda195[m 🚀 | v5.0.1 (Changed A:B Popup Location)
+[33m6837a239[m 🚀 | v5.0.1 (Reverted UV Update)
+[33mcba863cc[m 🚀 | v5.0.1 (Reverted UV Update)
+[33m2d97d522[m 🚀 | v5.0.1 (Reverted UV Update)
+[33m471370c7[m 🚀 | v5.0.1 (Reverted UV Update)
+[33m75f79493[m 🚀 | v5.0.1 (Reverted UV Update)
+[33me3d8a80e[m 🚀 | v5.0.1 (Reverted UV Update)
+[33m600dd376[m 🚀 | v5.0.1 (Fixed A:B Popup)
+[33ma167fc63[m 🚀 | v5.0.1 (Updated Ultraviolet)
+[33m1744593b[m 🚀 | v5.0.1 (#260)
+[33m434cc1ef[m remove lockfile
+[33m6e3cf2b0[m add vercel
+[33mec6ec52d[m 🚀 | v5.0.1
+[33ma340cb7c[m 🚀 | v5.0.1 (#259)
+[33me491017f[m improve readme
+[33m68f2e508[m 🚀 | v5.0.1
+[33mb4dc47c1[m Merge branch 'main' of https://github.com/airtag8892/Interstellar
+[33m8681902b[m fix icon
+[33m432a6292[m 🚀 | v5.0.1
+[33m76a179d7[m Merge branch 'main' of https://github.com/airtag8892/Interstellar
+[33m971775ce[m add papas scooperia + papas sushiria
+[33m9345dead[m Merge branch 'InterstellarNetwork:main' into main
+[33m77a0dcef[m 🚀 | v5.0.1
+[33m91f5e1d0[m Merge branch 'InterstellarNetwork:main' into main
+[33m329c7b36[m fix eagler
+[33mbe7afd82[m Merge branch 'main' of https://github.com/airtag8892/Interstellar
+[33m961a0cfb[m discord.gg/interstellar
+[33m41c286ee[m discord.gg/interstellar
+[33m5063fd3b[m discord.gg/interstellar
+[33m902d9dda[m Merge pull request #251 from wyabubbo/main
+[33mad9f930c[m discord.gg/interstellar
+[33md00cb065[m Merge pull request #250 from wyabubbo/main
+[33m9c30685b[m discord.gg/interstellar
+[33mab11b9ee[m Merge pull request #249 from airtag8892/main
+[33m87f7aea7[m add ngu idle
+[33mf8b2a1be[m Merge pull request #247 from DerpmanDev/main
+[33m4244f0bb[m v5.0.1 | discord.gg/gointerstellar
+[33mf79f1b40[m v5.0.1 | discord.gg/gointerstellar
+[33m81364890[m v5.0.1 | discord.gg/gointerstellar
+[33m8de71747[m v5.0.1 | discord.gg/gointerstellar
+[33maa9a0920[m v5.0.1 | discord.gg/gointerstellar
+[33m18fd0ff1[m v5.0.1 | discord.gg/gointerstellar
+[33md279a9ca[m v5.0.1 | discord.gg/interstellar
+[33m31914323[m junior
+[33m1ccd6971[m add ev.io
+[33mb595be3a[m Merge branch 'main' of https://github.com/airtag8892/Interstellar
+[33m0db9c303[m github please actually work this time :3
+[33m799bed05[m stupid github
+[33m79fa4695[m add gladihoppers
+[33m9bbb1806[m fix custom backgrund bug
+[33m32df3baf[m Update main.css
+[33m0fb98936[m Update main.css
+[33m97b2f39e[m v5.0.2
+[33m7d491dbc[m Merged Scripts
+[33mc892770e[m New Themes + Merge Scripts
+[33mcf414d22[m junior is super duper cool #246
+[33m8794ed89[m Merge pull request #1 from InterstellarNetwork/main
+[33mbd0767f8[m minor bug fixes
+[33mdf8897d2[m added the ablility to toggle uv and dynamic
+[33m220a9b56[m Merge pull request #245 from juniorbutyeah/main
+[33me0f91ef6[m Merge pull request #244 from InterstellarNetwork/imgbot
+[33m2ea64817[m dynamic + uv update!!
+[33mffe05526[m [ImgBot] Optimize images
+[33mcbc0891e[m Synced Ports
+[33m33e81391[m v5.0.1 | Fixed Background Images
+[33m7014d41a[m v5.0.1 | Removed Ads
+[33m14f856b3[m v5.0.1 | Fixed Hd Today Logo
+[33mae9b7671[m v5.0.1 | Merged Scripts + More Apps
+[33m9e66e2a4[m Fix Discord Login Issue
+[33m0e54b19d[m Merged Go.js + Index.js
+[33mfc215ca8[m Merge pull request #238 from airtag8892/main
+[33m1f5cb8db[m add sandtrix
+[33m557e484e[m update itch icon
+[33mc6e56737[m add donitz
+[33mc09569d4[m add brain test 3
+[33mfdca2dd4[m and ofc i broke something in my last commit
+[33m945626cf[m add brain test 2
+[33m56ffd729[m add brain test
+[33m59fb968f[m Fix UV Being Blocked
+[33m735b91e0[m discord.gg/interstellar
+[33mb8e53729[m Fixed Ads (Again??)
+[33mc73991cc[m Fix Home Page CSS
+[33me5b93cda[m Removed Ads
+[33mee7bb183[m ignore
+[33m13f337c8[m Ad Fixes + Lazy Loading
+[33m6997384e[m removed ads
+[33mf547a245[m Added Ads
+[33mf2392edc[m Merge pull request #235 from RisingGlitch/main
+[33me9c5a846[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m6b7d85f0[m change port back to 8080
+[33mc389ca8d[m Money (ads)
+[33m335f0162[m Merge pull request #232 from airtag8892/main
+[33mdebf0cd1[m add stickman hook
+[33m49fad3c6[m change jetpack joyride link so it works better/loads faster
+[33m08af8711[m cloudflare suck :( (remove doge miner)
+[33m6117201b[m Merge pull request #231 from airtag8892/main
+[33mf47c4feb[m add doge miner 2
+[33mf4ae8860[m add jetpack joyride
+[33m9b3d14bb[m add there is no game
+[33m72fdc8e4[m add merge fruit
+[33m930ac57d[m add timeshooter2
+[33m87c9b9c7[m add tetr.io
+[33mec3bb88e[m add yohoho
+[33m5348e25a[m add neal.fun
+[33m4afa4cc2[m bro the game i added was already on interstellar wtf
+[33md68d3bf0[m add mr.mine
+[33m2463aa6a[m add google feud
+[33m1bdff55e[m add candy jump
+[33m0f2c9ad0[m how did i forget to actually add the game when i added the game :skull:
+[33m8b2bdae8[m add rainbow obby
+[33m2b91ed14[m add tunnel rush 2
+[33med32a362[m add tunnel rush
+[33m94b56cf5[m Merge pull request #230 from airtag8892/main
+[33m8b7eb14a[m Merge pull request #228 from InterstellarNetwork/imgbot
+[33m7e1d9336[m fix papas wingeria icon cuz im very special :skull:
+[33ma58b68aa[m add papas wingeria + papas pancakeria
+[33m59c19c40[m add papas cheeseria
+[33m693e9397[m add papa's burgeria
+[33mdf631e25[m add happy wheels
+[33m1b98edc3[m im actually such an idiot omg
+[33m1933df56[m Merge pull request #229 from airtag8892/main
+[33me80d4be4[m add riddle school 1
+[33m67ebb208[m add scratch
+[33med275f35[m add freemovieswatch.tv
+[33mc4abc16b[m im an idiot
+[33m0be62195[m add rocket bot royale
+[33m9aa82df0[m add powerline.io
+[33m402b8992[m add buzzfeed
+[33m8cdab55d[m add florr.io
+[33m1116c016[m add wattpad
+[33m71bf1283[m add minecraft classic
+[33m8afa0627[m add territorial.io
+[33m04825ee1[m [ImgBot] Optimize images
+[33m0ae8959a[m Merge pull request #227 from airtag8892/main
+[33md9c3c951[m add eaglercraft 1.5.2
+[33mbd164383[m add gunspin
+[33md8f53fc0[m add burrito bison
+[33m28033704[m add feedvid live
+[33md50c192b[m Merge pull request #226 from airtag8892/main
+[33m152a7fe5[m add learn to fly 3 (requested by 1148334569880309821 on discord)
+[33mc8070f6c[m Merge pull request #225 from airtag8892/main
+[33m119075c5[m add duck life 4
+[33m6ec9633f[m add duck life 3
+[33m24d80632[m add duck life 2
+[33mb0ab1aef[m add duck life 1
+[33mcf248786[m add johnny upgrade
+[33m7ece3d99[m add tiny fishing
+[33m41cb842f[m forgot to edit duckduckgo app name
+[33mccff84d7[m add evades.io
+[33m400ca944[m add duckduckgo because apparently people want that on a proxy :skull:
+[33mbe7de272[m add papa's freezeria
+[33m0ffe553d[m add bloxd.io
+[33m0b48bdb1[m add mope.io
+[33m65ec8d1c[m add thelast.io
+[33m0e9ab416[m better dynast.io icon
+[33m75256995[m add dynast.io
+[33m245f5e03[m deleting a game i added bc i didnt know that game was already on interstellar :skull:
+[33m48f75569[m Add taming.io (from a game request)
+[33m4f2583d5[m Fixed PS2 Emulator
+[33m3759e0a9[m Fixed Monkey Mart
+[33meb4def0c[m Fix About:Blank Function
+[33mc1a45f5a[m Fix
+[33m0e9bc5d3[m Fix
+[33m169ac32b[m About:Blank Button
+[33ma223a90b[m Added Alert Variable
+[33m45b23d91[m Added Retro Bowl
+[33m401b723d[m Merge pull request #218 from RisingGlitch/main
+[33m2cb76111[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33me0453f63[m Legacy V4 Theme Added
+[33m9b14ef42[m Merge pull request #217 from RisingGlitch/main
+[33m86d24c63[m Adding reload/fullscreen buttons to tab.html (hopefully I didn't break anything)
+[33m6dfdfa74[m Merge pull request #211 from GhostXDev/patch-4
+[33mbde18017[m Organize Apps
+[33me9afe0e7[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m1c8b20e5[m Fix Cluster Rush + Add Discord Login Option
+[33m0ab749a4[m Remove Pointless Button.
+[33m001ea0a2[m Merge pull request #216 from interstellarontop/main
+[33m3cd64a46[m Update README.md
+[33m3cd14d25[m Merge pull request #214 from InterstellarNetwork/juniorbutyeah-patch-1
+[33mbaffad77[m Removed Now.GG (Broken)
+[33mb966b896[m Fix Picture
+[33m4cc4a374[m Added ChatGPT
+[33m8eb32bd2[m uncomment tab name
+[33m9cb782ce[m ReplitRead
+[33m4ce96a3d[m Merge pull request #210 from InterstellarNetwork/xinterstellar-patch-1
+[33m63b42465[m Removed Duplicate Game
+[33mc6907fa2[m Fix Games.
+[33mc9737da6[m Merge branch 'main' of https://github.com/InterstellarNetwork/Interstellar
+[33m7b636172[m Zombs Royale
+[33ma056ed66[m Merge pull request #209 from InterstellarNetwork/revert-207-patch-3
+[33mfc5ab06c[m Revert "Might've fixed the issue with the image duplicating across the screen..."
+[33m63711e57[m Merge pull request #207 from GhostXDev/patch-3
+[33mdf239494[m Update README.md
+[33md0cc741a[m Merge pull request #206 from GhostXDev/patch-1
+[33m06790b03[m Update card.css
+[33me78cac4e[m Update README.md
+[33me37dace2[m Merge Routes into the Static Folder.
+[33m1d68641e[m v5
+[33mc81694a0[m v5
+[33m3afaa8cb[m Updated Game Request Link.
+[33m95ab6107[m More Tab Cloaking Options.
+[33m8949020c[m Move Icons to the Right Side.
+[33mf2650262[m Tab Cloaking Working on All Pages
+[33m8392e8b8[m Fix Cloaking Script
+[33m3564af3b[m [ImgBot] Optimize images
+[33mc0bc6dd5[m [ImgBot] Optimize images
+[33m35225874[m Interstellar V5
+[33m1bb50431[m v5
+[33m4ea4a739[m v5?
+[33mf79c337d[m Removed Ads
+[33m5cc0e838[m .
+[33m1fb15c98[m Update Route
+[33m5e78083c[m Update README.md
+[33m71657d6b[m Merge pull request #191 from InterstellarNetwork/revert-190-main
+[33m058f7c0f[m Revert "Updating UV for NowGG Bypass."
+[33m3bea1d0c[m updating uv for now.gg bypass!!
+[33mb11f7285[m Updating UV for NowGG Bypass.
+[33macb93ad4[m Added Now.GG
+[33m401e9def[m Removed Now.GG
+[33ma5812bbf[m Changed Project Name
+[33m492fc0fe[m Removed Google Adsense Scripts.
+[33m7204e1d5[m Removed Shuttle Bypass.
+[33m2d369d94[m Removed Zoro.To
+[33m0faa00c2[m Now.GG
+[33m05eb0d30[m Now.GG
+[33m9eb7a99a[m Removed Astroid's Now.GG Bypass.
+[33mec78b77c[m Fixed Now.GG
+[33mf21b1202[m Fixed Now.GG
+[33m1dffc7de[m NowGG works again
+[33m3364355e[m Merge pull request #187 from liutristan/patch-1
+[33mbd44b1d9[m Update apps.html
+[33m5aabea0b[m Google Adsense
+[33m4f4611ce[m Google Adsense
+[33m5318d980[m Changed Discord Invite Link.
+[33mb5fd294c[m Removed All Ads. Again...
+[33m837f5e5a[m Added Ads.
+[33mcddd838c[m Removed Ads.
+[33m8469d70d[m test
+[33ma7ab68c3[m Test
+[33m3c8ef9bc[m Removed Ads.
+[33ma834a7f7[m Update README.md
+[33mcdb88648[m ads
+[33m814da00f[m Added ShuttleGPT
+[33m20d87018[m Ads
+[33mebb5b27a[m Delete compress.yml
+[33m62bf208e[m Merge pull request #184 from FatGrizzly/main
+[33m0211cf4f[m compress images
+[33m456c5cb9[m fix
+[33m84705169[m ads
+[33m35900da4[m fix ig
+[33m1139f499[m ads
+[33m42929398[m ads
+[33m08b1d10a[m ads
+[33m04ddfc01[m Revert Cloaking Code
+[33m81251e20[m Update main.js
+[33m9d04d69f[m Update main.js
+[33m475065c2[m Update main.js
+[33m76293f02[m Update main.js
+[33m9d5916ff[m Update search.html
+[33m3d992139[m ads
+[33m3075ccba[m ads
+[33m585e8783[m removed ads
+[33m79b854c7[m ads
+[33m6cda68e1[m Merge pull request #176 from interstellarnetwork/revert-175-main
+[33mc794704d[m Revert "update uv"
+[33mc238a47d[m Merge pull request #175 from juniorbutyeah/main
+[33m3b45e2d5[m update uv
+[33m58147cec[m fixed??
+[33mbb860953[m fix
+[33mc3362ec5[m fix
+[33ma93fd10b[m fix
+[33mddc6e96f[m fix
+[33m0c57915f[m fix
+[33m44375993[m fix
+[33m37212702[m Revert
+[33m009e6a72[m test
+[33m3c5807da[m i think im smart??
+[33m234ce886[m IM SO DUMB
+[33m5207bd75[m Updated Ultraviolet & Bare Server
+[33m009de6a7[m Fixed Routes
+[33mf9297688[m Reverted Ultraviolet, Bare Server & Widgetbot Page
+[33m045dae49[m ok
+[33m9e76834a[m package lock
+[33m071523fb[m Updated Ultraviolet
+[33mbf5acecf[m Update Index.js
+[33m8947b9b9[m test
+[33mc16fb999[m Updated Ultraviolet.
+[33m86d6c3ce[m Reverted Ultraviolet
+[33m1de4f808[m Removed Routes
+[33m66547de9[m Updated Ultraviolet.
+[33m7c11cbdb[m Merge pull request #174 from interstellarnetwork/juniorbutyeah-patch-1
+[33ma215f64b[m Merge pull request #173 from Maximum-EZ/main
+[33m585e45ca[m update index.js for bare v2.x
+[33mfa5139d2[m Formatted Everything
+[33m9ebd1578[m Fixed Serving Static Assets
+[33md665c691[m Updated Routes + Cleaned up some code
+[33m11b6c134[m test
+[33m2bcdc705[m test
+[33m381a780a[m test
+[33md1ee8a48[m test
+[33m5613ba23[m yea
+[33m9f6fcfac[m Added Stumble Guys
+[33m23eadec9[m fix
+[33m51b975c7[m fix
+[33m0900bf60[m test
+[33ma19d8295[m fix
+[33mc7325404[m v5
+[33m4e7d51be[m Merge pull request #166 from GreenyDEV/main
+[33m47c819aa[m bump bare server version
+[33m2b741b4e[m delete packagelock
+[33mecbce2a6[m Update package.json
+[33mf46c371c[m Cyclic Deployment works now?
+[33m5018817d[m v5
+[33m80232d87[m v5
+[33m9b18bd64[m optimize (i think)
+[33m1e4daa18[m test
+[33m0560f9bb[m test
+[33m14271841[m v5
+[33m8aac6ff6[m fix?
+[33mbef99d45[m Removed Arc
+[33m17eb1021[m Update uv.config.js
+[33mbec00793[m Update uv.config.js
+[33mf49310a9[m Update README.md
+[33me1e53aa4[m Merge pull request #160 from interstellarnetwork/imbubbo-patch-1
+[33m68b49d54[m Delete animals.js
+[33mba06244c[m Update play.html
+[33m0f5ae794[m Update uv.config.js
+[33m8a3bb4a1[m arc
+[33m51347096[m Merge pull request #157 from joetheshmoe/main
+[33m5cade3bc[m Create animals.js
+[33mb7e97a0b[m Update play.html
+[33m0a5f07a9[m fix
+[33m58e121b6[m fix
+[33m53ca378d[m fix subway surfers
+[33mbf0fa98c[m fixed riddle school 2
+[33m2095d2bd[m fix games
+[33m9368ca8f[m Fixed Route Bugs
+[33mcb15d9a7[m retro bowl
+[33m0645790e[m fix?
+[33m5d431ad5[m fix
+[33me0c024ed[m Update index.js
+[33m1d5354c4[m Fix
+[33m8712c48f[m Fix Routes
+[33m093d1b66[m Online Racing Game
+[33mf7df3bda[m Optimize
+[33m6bbaadfc[m Merge pull request #149 from juniorbutyeah/main
+[33m5a3a1e96[m Merge branch 'main' of https://github.com/interstellarnetwork/interstellar
+[33m4b409c4e[m added 10 games
+[33m8b89dbc2[m Update README.md
+[33mfa015394[m Fixed
+[33m289c7d0e[m Fix Cache Bug
+[33m6a95141c[m Change encoded url
+[33m075dd6b0[m gtag
+[33m617cff01[m fix
+[33ma21f6795[m Discord Login
+[33m2f3a8be1[m fix
+[33mbd4360f4[m Fix
+[33md2e33541[m fi
+[33mde9da13b[m Fix
+[33mfed090e7[m Fix again
+[33m2a40f1b9[m Fix 2.0
+[33m34e75907[m Fix
+[33meb6fbc8c[m Remove Ads
+[33mae2a99c9[m new
+[33m2aebf42b[m Fix
+[33md1f71e67[m Fix
+[33me950abcf[m Fix
+[33mc5b822f1[m Ads
+[33m00bea250[m Ads
+[33m2de1b1d1[m Fix
+[33m6398d272[m Fixed ads?
+[33ma53298d4[m Ads
+[33ma15957a7[m Ads
+[33m33d8dd00[m Fixed
+[33mfdf7e2ac[m Ads
+[33me475136c[m Ads
+[33m94191888[m Ads
+[33m2f2cc9f4[m Ads
+[33m47099ec9[m Ads
+[33m8c9ddabb[m Ads
+[33md5c075b7[m Ads
+[33mc6706c85[m ads
+[33m8907313d[m Ads
+[33mc67164a0[m ads
+[33m9973dc0e[m ads
+[33mc9481649[m ads test
+[33meec3ccde[m ads
+[33m22c04d31[m Ads
+[33mbf3a72f0[m ads
+[33m66ee8cfa[m Removed all ads
+[33mf574821e[m holy shit
+[33m28d69526[m Test
+[33mbf264c6e[m Test
+[33m89565bb1[m Fixed Ads
+[33m3613149f[m removed the shitty ads
+[33m6b507f75[m Fixed
+[33mf7993acf[m Ads
+[33m14f6b6b2[m Fix Ads
+[33m89a625b3[m Ads Fix
+[33m94486bca[m Fixed Ads
+[33m10d46737[m Ads
+[33mc8da973a[m fix
+[33mb2a9c34c[m Description Change
+[33m40987f99[m Donate
+[33me9140894[m Donate
+[33m9de8a239[m Donate
+[33m55bab571[m Donate
+[33m758a9a41[m donate
+[33mef7f2388[m Ads
+[33m625690d0[m Test
+[33m8194b14a[m donate
+[33mfd869093[m Donate Page
+[33m999b6d1b[m donate.exe
+[33m14c92511[m Update
+[33m9b174c4e[m Testing
+[33m27aa6b07[m Pls
+[33m8f86163d[m ads
+[33m5de2ad3f[m Update cookieconsentpolicy.html
+[33mb2594167[m Ads
+[33me1fbf9a7[m Ads
+[33m97eab4c9[m Ads
+[33m19aed653[m Ad Testing
+[33m0af7fec0[m Ads Test
+[33me798a4a7[m Ads
+[33m39db89d4[m ads
+[33me9af9bed[m [ImgBot] Optimize images
+[33mb99f73fa[m Remove Ads
+[33m690c56cc[m Ads
+[33m5bca6c1e[m Ads?
+[33mc73488e8[m [ImgBot] Optimize images
+[33m364fb985[m Removed 9Anime
+[33m1794268a[m Analytics
+[33mf4428bd8[m Update apps.html
+[33mc652e117[m idk
+[33m88e4cfe8[m Fix
+[33mdc9011d4[m Fix
+[33m55b72fc1[m Fix
+[33m42e88299[m Fixed
+[33m6fe283d2[m Fixed
+[33m008b6bfc[m Fix?
+[33md318db73[m Added GoGuardian Bypass + About:Blank Fix
+[33m3295c3f0[m Fix
+[33mc42e5228[m test
+[33mfd8d8ee0[m Fix
+[33m4c5ae690[m Fix?
+[33mf1ebf34d[m Fix?
+[33m4a33af51[m Fix
+[33mbd123fcb[m Fix
+[33m35a8e6d8[m Update go.html
+[33m25437957[m Fix
+[33m4a40d0a6[m Fix & Cleaner Code
+[33m3d7bb684[m Fixes & Clean Up Code
+[33mb946fad9[m Fixed
+[33mec84541c[m Fixed
+[33m9dead08f[m Fixed Go Script
+[33ma5aa8d86[m Fixed Games Page
+[33m87c5098f[m Games Page Fix
+[33md1d1248e[m Google Analytics
+[33mc8a579a9[m image fix
+[33macf24dd8[m Fix
+[33mad861e98[m Fix
+[33mec189e22[m changed code
+[33m26ea8e6b[m Merge pull request #141 from fidind3211/main
+[33m1ce58336[m WebP!
+[33mc829aa76[m remove all images
+[33m7c19e0e2[m Quality of Life Update
+[33mb411631f[m Quality of Life Update
+[33mf18af5e0[m Quality of Life Updates
+[33mcbeaf1df[m Update play.html
+[33m087a7dad[m Create main.css
+[33m29a4e6c6[m W
+[33m89e18e94[m hot
+[33mcfdc8c10[m Merge pull request #139 from joetheshmoe/patch-1
+[33md70f106d[m Update main2.css
+[33me1a701d3[m Cloak
+[33md3dd365d[m Update README.md
+[33ma3fe8678[m Junior is hot #138
+[33m254caed0[m nodejs optimized to the max
+[33m0d763c78[m Merge branch 'main' of https://github.com/interstellarnetwork/interstellar
+[33mc0ea22ca[m Optimization
+[33ma5687f55[m Fix
+[33m1dbfb8a2[m Optimization
+[33m20a1e672[m Games Page
+[33m08745075[m Games Page Fix
+[33maee855eb[m Fixed Games Page
+[33m8540c973[m Roblox Kid Update
+[33m2daecf77[m 3kh0 scrapes games anyway he doesn't need any credit
+[33mcc50337f[m Roblox
+[33m065c370d[m Removed Cheats Page.
+[33m9a038c9f[m Optimization
+[33m20425524[m Optimization
+[33mb84261f9[m Optimization
+[33m38509433[m Optimization
+[33mc50afd89[m Optimization
+[33ma42f343b[m Optimize Code
+[33m4cd4a0fb[m v4.1.3
+[33m39f934d6[m v4.1.4 - Beautify Code + Remove Arc
+[33mebe13e77[m Beautify Code + Drive Mad
+[33m80e5f84c[m v4.1.3
+[33m5337aceb[m v4.1.3
+[33m95d8335a[m Merge pull request #137 from juniorbutyeah/main
+[33m8698f4dc[m added inter font to settings + searchbar is hot now
+[33m5e643427[m v4.1.3
+[33m392898ae[m Merge pull request #134 from joetheshmoe/main
+[33mb14213d2[m Merge branch 'interstellarnetwork:main' into main
+[33m00fec9db[m Update apps.html
+[33ma0e42746[m Update index.html
+[33m1cde93f6[m Update index.html
+[33m57a5052b[m Merge pull request #133 from joetheshmoe/patch-18
+[33m790b1420[m Update play.html
+[33mb7db0cdc[m Merge pull request #132 from joetheshmoe/patch-17
+[33me05dc512[m Update settings.html
+[33m8ae97dc7[m Update panic.js
+[33me846507c[m Merge pull request #131 from joetheshmoe/patch-16
+[33md6094e12[m Update panic.js
+[33m3e4c1e8b[m Merge pull request #130 from joetheshmoe/patch-14
+[33m83bae8ef[m Merge pull request #129 from joetheshmoe/patch-15
+[33m4a445c15[m Update panic.js
+[33m4d6d4e14[m Update settings.html
+[33m2ae31bf0[m Panic Key Config #128
+[33m2f5fe49f[m Update settings.html
+[33mf0e9040c[m v4.1.3
+[33m6e4c6e5e[m v4.1.3
+[33md131dec3[m v4.1.3
+[33m403143d3[m v4.1.3
+[33m4c5a69bb[m v4.1.3
+[33m030b11af[m v4.1.3
+[33m07a8fca6[m v4.1.3
+[33m5f0fe8df[m v4.1.3
+[33m2a271562[m v4.1.3
+[33md6f53032[m Update README.md
+[33m89bf0bb1[m Apps Page Searchbar #124
+[33me8e4c0ae[m oops
+[33m730216cf[m added searchbar to apps page
+[33mfcbb364c[m Customizable Panic Button #123
+[33m8c867bd8[m Update panic.js
+[33m645cf442[m Panic Button #122
+[33me6d84503[m Update settings2.html
+[33m2448e174[m Update settings.html
+[33mc8d949c9[m Update play.html
+[33m53c3a6e2[m Update math.html
+[33me7f0d5d0[m Update go.html
+[33m261623cc[m Update donate.html
+[33m0e77e528[m Update chat.html
+[33mb3692992[m Update changelog.html
+[33m4bc4c279[m Update apps.html
+[33me7afe6b0[m Update 404.html
+[33m5c8f246e[m Update index.html
+[33m8b913a7d[m Create panic.js
+[33mcd70c8c9[m 404 Page Fix #121
+[33mad793f3b[m fix 404 page
+[33md25c40db[m v4.1.3
+[33m61d793b3[m v4.1.3
+[33m465ff179[m v4.1.3
+[33m6e5c1ff2[m Update README.md
+[33m44c7228d[m v4.1.3
+[33m0696acf4[m v4.1.3
+[33m9304a063[m v4.1.3
+[33mf00eee82[m v4.1.3
+[33m8b22cecf[m v4.1.3
+[33m0124ba87[m "Added" Instagram
+[33mac46ad9b[m css fix
+[33mcd817652[m Update and rename setttings2.html to settings2.html
+[33md98a16cc[m New Settings Page Test
+[33md2bcb2a9[m Settings Page Test
+[33me9572ed7[m Added Astroid
+[33mf96c1e09[m Update README.md
+[33m8e6a2fbe[m Update README.md
+[33m9acda8ab[m Update README.md
+[33m2eec0fa7[m Update README.md
+[33m8494c03f[m Update README.md
+[33ma1d8e26f[m Update README.md
+[33md3a138f7[m Update README.md
+[33m96b7f116[m Update README.md
+[33m2d8707aa[m Update README.md
+[33m7cb03770[m v4.1.3
+[33m2f411fb8[m na
+[33m35a026a4[m remove ads
+[33m961e225d[m Added ChatGPT Proxy
+[33md9534d7a[m v4.1.3
+[33m0b2213a7[m v4.1.3
+[33m2b269e53[m v4.1.3
+[33mff1722fd[m added ads to proxy page
+[33m4ae86c6d[m fuck hilltop ads
+[33m3b3f40c2[m Added Pokemon Showdown #113
+[33maf2ebe4a[m Pokemon Showdown Icon
+[33ma91fbfca[m Pokemon showdown
+[33m82b1e36a[m Added Kirby and The Amazing Mirror
+[33mfbf53b58[m Update go.html
+[33mef02fe8a[m v4.1.3
+[33m8bca83d6[m Fixed Games Page
+[33m3e6e61e4[m Fixed Games Page
+[33m03d905c8[m Update README.md
+[33m5eaf7c0e[m Games Page Fix #111
+[33m594e9f7b[m Cloaking Settings #109 (W Codebowser)
+[33m1f73c22a[m Moved Slither Io to Corect alaphbetical order
+[33me2612c0c[m Update changes.js
+[33m9f579cb0[m Update settings.html
+[33me8f57db0[m Create changes.js
+[33ma7f588ab[m Create name.js
+[33m493e68c7[m Update settings.html
+[33m5df15329[m Update settings.html
+[33m6520e4f7[m Update cloak.js
+[33m21145e9b[m More Games #108
+[33m3c86e1ae[m Update index.html
+[33m652952f4[m Add files via upload
+[33m1253c3cf[m Update play.html
+[33m3fa2b8a7[m Update index.html
+[33m41585b11[m Update index.html
+[33macac72f2[m Update loading.html
+[33mf414c45e[m Update loading.html
+[33mfc0a826c[m Update loading.html
+[33m2908bdd9[m Update loading.html
+[33mfc8b8aa9[m Update loading.html
+[33m87dd3d9b[m Update loading.html
+[33m6f107b78[m Merge branch 'interstellarnetwork:main' into main
+[33m47da6968[m Update play.html
+[33macd63f53[m v4.1.3
+[33ma6e773a8[m v4.1.3
+[33mef23de01[m v4.1.3
+[33mf756afdb[m v4.1.3
+[33md4df55cb[m v4.1.3
+[33mab520d07[m v4.1.3
+[33ma5e898cd[m v4.1.3
+[33m5ddbafa8[m v4.1.3
+[33mebcb5592[m Update index.mjs
+[33mb4ca6464[m Delete .gitignore
+[33m7bd99651[m v4.1.3
+[33m061c5d0a[m v4.1.3
+[33m856a04d7[m v4.1.3
+[33m96c99ecd[m I hate skids
+[33m84a3eae5[m Slither.io #106
+[33m5a555dd5[m Fixed Slither Io
+[33ma1a0e9b4[m Icons Slither
+[33m39332a02[m Add Slither Io
+[33mfa3ca178[m Movie Sites #104
+[33m003a3de9[m Add files via upload
+[33m11fc2f5e[m Merge branch 'interstellarnetwork:main' into main
+[33mec1adeb8[m Update apps.html
+[33m968bb085[m More Games #103
+[33m6b94897d[m Update play.html
+[33m495f7f9a[m Add files via upload
+[33m2197dde6[m Update play.html
+[33m746277f2[m NAME FIX
+[33ma865d615[m Add files via upload
+[33mb70cd7db[m Delete dreader.png
+[33mdb7c2366[m Merge branch 'interstellarnetwork:main' into main
+[33m3999c9ec[m Add files via upload
+[33mc5f85480[m Delete fallout2.gif
+[33md4c5da51[m Add files via upload
+[33mb1be573e[m Update play.html
+[33m4590d00b[m open forms link in new tab
+[33m8542f63f[m fixed broken game page
+[33mf901be2a[m Fixed Retro Bowl, Again.
+[33m7a5994ee[m Fixed Retro Bowl
+[33m3ae42c7d[m Geforce NOW Bug
+[33m12d2b611[m Create index.js
+[33m8e74fedf[m Update Dockerfile
+[33md58b83b2[m Update uv.config.js
+[33mf7746634[m Update Dockerfile
+[33m8f1e78f2[m Fixed Saul Game
+[33mdaacac3c[m Add files via upload
+[33m627d4c48[m Delete saulrun.png
+[33m996224fa[m Update play.html
+[33mc9323215[m More Games #101
+[33m783c084b[m Add files via upload
+[33md49214c7[m Delete spaceplan.png
+[33m7d6a23c8[m Delete saulkart.png
+[33m1260566c[m Add files via upload
+[33m98263ab3[m Add files via upload
+[33mbc0fa476[m Add files via upload
+[33m53c7aebe[m Add files via upload
+[33m3c31583b[m Update play.html
+[33m1f9ab4ef[m Delete plantsvszombies.png
+[33m7479241a[m Update play.html
+[33m6dd32339[m Update play.html
+[33m5978ad24[m Update play.html
+[33m7e36dddb[m Add files via upload
+[33m091ec932[m Update play.html
+[33m5ad42e59[m Update play.html
+[33m1e0c1d44[m Update play.html
+[33m3bf7468a[m Update settings.html
+[33md602aed0[m Update settings.html
+[33m0af0608f[m Update play.html
+[33m128fc802[m Update play.html
+[33m4df206ba[m Add files via upload
+[33mbb3a0fc0[m Update play.html
+[33m5c265928[m Update play.html
+[33m89785adb[m Add files via upload
+[33mc640b0e6[m Delete 1UO0kx.png
+[33m0ad45ac4[m Add files via upload
+[33me16e83c9[m Merge branch 'interstellarnetwork:main' into main
+[33maa943f6b[m Update settings.html
+[33mbb01a6b5[m Update settings.html
+[33m67643f7e[m Update web.html
+[33ma52b8859[m Update web.html
+[33mc91f5e8d[m Update web.html
+[33mb1889ddd[m PULL REQUEST #100 | Page Redesign
+[33ma7464dc1[m Update settings.html
+[33m6a73afb7[m Update settings.html
+[33m06e04d56[m Update donate.html
+[33m186de5b3[m Update donate.html
+[33m3789b204[m Update 404.html
+[33m545f5877[m Update 404.html
+[33m3bafcff4[m Update 404.html
+[33m1e40715f[m Update 404.html
+[33mbe461a80[m Update 404.html
+[33mef6eba58[m Update 404.html
+[33mf72eef9a[m Update cookieconsentpolicy.html
+[33m5bbc1847[m Update loading.html
+[33m9520338a[m Node.js Routes #99 - Interstellar Version 4.1.1
+[33m8db227d6[m routes in nodejs
+[33m38af2552[m Delete public directory
+[33m1287174d[m Interstellar Version 4.10 #98
+[33mb87d3d62[m Merge branch 'main' into main
+[33m9d0aaabd[m Create package-lock.json
+[33m4f121609[m Delete package-lock.json
+[33m2e59cdc5[m Create package-lock.json
+[33m93e3f58a[m Delete index.js
+[33m84488f11[m Delete uv.handler.js
+[33m0352b711[m Interstellar Version 4.10
+[33mf7490de6[m Final Fixes.
+[33md0c6ae6a[m Final Bug Fixes.
+[33m5bc2f46c[m fix
+[33m0d79bc24[m porting
+[33m925c77a5[m fix 2
+[33ma08de66c[m fix 1
+[33m9255511f[m start from scratch
+[33mbf07472c[m test
+[33m56db373b[m okay, i'm just stupid LMAO
+[33m36f3665e[m fix
+[33m67384918[m fix 2
+[33ma6a3692a[m fix
+[33m12dd1b72[m fix?
+[33m72da34c7[m Update index.js
+[33mc3012a1d[m fix
+[33mda33b065[m W?
+[33mef0715c2[m fixed donate page, pls give money
+[33m890eee44[m fix
+[33m9205eede[m Update play.html
+[33m3b9727be[m Delete package-lock.json
+[33m6fa49a3f[m fix 1
+[33m1829e401[m revert index.js and files
+[33mb3491ce0[m fix
+[33ma26665ec[m fix
+[33m8a9a07f7[m fixed now.gg games (tristan is sped)
+[33mdf521942[m cloaking
+[33m9decc093[m fix
+[33m9b6c6263[m Update apps.html
+[33m1c95f791[m Merge pull request #93 from interstellarnetwork/ads
+[33mf23c7372[m added ads
+[33md067b5f9[m Update search.html
+[33m0fca203a[m Added the "Report a Bug" button.
+[33meb33c2fd[m updated ultraviolet
+[33mf28e45d5[m new theme
+[33mf60085b8[m Merge pull request #92 from interstellarnetwork/main
+[33m6b8fde2a[m Delete public/games directory
+[33m9c6c73f2[m Merge branch 'interstellarnetwork:main' into main
+[33mf9678489[m favicon update
+[33m4d56ef29[m new games + bug fix
+[33mf6c9d2b4[m fix i think
+[33mb29891ad[m Update index.js
+[33mff91fb50[m Update go.js
+[33m3e081b9b[m Rename src/go.html to public/go.html
+[33m7e2f3f07[m skids are annoying
+[33m1845daf8[m no cache on proxy page
+[33m3f7f601d[m telling the skids to clear their cache ig
+[33m7b95e590[m Update go.js
+[33mee9a2b2e[m Rename public/go.html to src/go.html
+[33mb8dc6f13[m Update index.js
+[33m6c4898f1[m fixed
+[33m97d16a0b[m fix
+[33m5ddabb5c[m Rename src/go.html to public/go.html
+[33m999881b3[m Create package-lock.json
+[33meae95f3f[m Delete package-lock.json
+[33ma50868fd[m Merge pull request #91 from juniorbutyeah/main
+[33mf5a14f95[m index.js becomes better and files a little more organized
+[33mafe33aee[m routes and exprees in index.js
+[33m9e58b650[m revert
+[33mc8dcfb77[m fix?
+[33m7be716f7[m hopefully i dont break it
+[33m550a3265[m fix
+[33mc243a9e6[m fix
+[33m6cb76942[m test captchas with about:blank
+[33me412e872[m fix
+[33m646dff26[m fix
+[33m788a9f61[m test
+[33mc3879ff9[m test
+[33m024ae44a[m revert to old cloaker
+[33m0b799077[m discord.gg/gointerstellar
+[33m63177f1c[m pls
+[33m0250786b[m test4
+[33md22768e4[m test3
+[33m9ff40c70[m test
+[33m1619370e[m fix?
+[33mf9878b8a[m test lol
+[33m10396a4e[m bug fix + testing 404 page
+[33mbd914801[m added basketball stars
+[33m929166fa[m shuttle = skiddle (L Tristan)
+[33m59626ff5[m shuttle = skidded (L Tristan)
+[33m0ae57e03[m fixed nowgg.me games
+[33m5ce09340[m added learn to fly idle + bug fixes
+[33mfd1787e1[m Update README.md
+[33m46b8928f[m Update README.md
+[33m6b773c71[m Merge branch 'interstellarnetwork:main' into main
+[33m7014e2a1[m Fixed Deploying to Render.
+[33m805c185d[m bug fix + nav bar fix
+[33mfa77ba4c[m bypassing content keeper?
+[33m07444bc4[m fixed pt 2
+[33m6960efb9[m alienhub ad fix
+[33mc0639733[m donate
+[33m19223666[m updated read me for the skids
+[33m04fc28f4[m fix
+[33m5163db21[m test
+[33me053f59d[m Merge branch 'interstellarnetwork:main' into main
+[33m55853134[m im sped
+[33me473d2b0[m Update index.js
+[33mf3bc14d3[m holy shit im sped
+[33m0d2a0e4a[m Delete package-lock.json
+[33ma4f4efa5[m Update package-lock.json
+[33m76d1d7d2[m Update package.json
+[33mf2c87c7e[m uhh
+[33md9131895[m hopefully this works
+[33m998ae93c[m hopefully this works
+[33m490599ab[m Rename index.js to src/index.js
+[33m2d2ab46c[m hopefully this works
+[33m4a2e4cf9[m Delete index.mjs
+[33m8e771c9b[m Update index.mjs
+[33maf8faf82[m Update README.md
+[33ma2dac8b3[m added snapchat
+[33mcdbd52ae[m added snapchat
+[33m34d15a25[m fix
+[33m3082e3eb[m bug fix
+[33mfe0940f9[m fix 2
+[33m80059892[m Donate Page Test
+[33m33178a69[m fix
+[33m0c08d0a8[m test4
+[33m351f6725[m test3
+[33m75957d4b[m test2
+[33ma2bbffae[m test
+[33mb4b06b2a[m bug fix
+[33m0d9900f2[m removed built in cluster rush
+[33m0f59bed7[m fixed cluster rush
+[33m0555528e[m Merge branch 'interstellarnetwork:main' into main
+[33m646fc498[m added drift boss
+[33mb2b73aee[m fixed idle breakout + added world box
+[33m7ab19ec8[m update donate page
+[33m07179376[m donate page test
+[33m61c6238b[m Merge branch 'interstellarnetwork:main' into main
+[33m368301a8[m Merge pull request #81 from interstellarnetwork/bigfoot
+[33m26843d6a[m Merge pull request #77 from joetheshmoe/patch-4
+[33meec264dc[m Merge pull request #80 from supaub/main
+[33mfeec0cb8[m Fix the Tab Cloak
+[33m7760f2f2[m Removed Duplicate Game
+[33m2309420b[m Replit Wiki Deployment Button
+[33mbc67c5d5[m App.json for deploying to Heroku.
+[33m7d3436b7[m Delete package-lock.json
+[33m3447a6ca[m Create package-lock.json
+[33m3a658c25[m Delete .cicleci directory
+[33m89a1ebbe[m Merge pull request #78 from interstellarnetwork/circleci-project-setup
+[33m9be16165[m Add .circleci/config.yml
+[33m3b31b8ec[m Merge branch 'interstellarnetwork:main' into main
+[33m3c2f0a14[m Fixed CircleCI Config File.
+[33mad001e86[m Config File for CircleCI
+[33m9965dbea[m Merge branch 'interstellarnetwork:main' into main
+[33mca57987a[m transitions disable pt 1
+[33m22f77add[m removed loading animation + fixed games page bug
+[33madfaf3f9[m Update package.json
+[33mb251ba7a[m Update cloaker.js
+[33m437039c1[m drift hunters popup
+[33mf34de5b6[m Merge pull request #75 from joetheshmoe/patch-3
+[33mbd1b5478[m cloak enabled by default
+[33m6065367a[m Merge pull request #74 from interstellarnetwork/revert-69-main
+[33mb3130d2b[m Revert "Flappy Royal Game"
+[33med44ca0d[m Merge pull request #69 from Yetval1234556/main
+[33m68b1758a[m Updated Cloaker.js #73
+[33m1aa3f34c[m Settings Page Fix #72
+[33mc8ea55cb[m Update cloaker.js
+[33m3116cc1a[m Update settings.html
+[33m49f034e6[m Update popup.js
+[33m97950a54[m Merge pull request #71 from joetheshmoe/main
+[33m92428f2d[m Delete package-lock.json
+[33m8d5870aa[m roblox is fixed shut the fuck up
+[33ma55b3137[m Update animation.js
+[33ma4f56f98[m Update settings.html
+[33me606e4b7[m Update widget.html
+[33m544faaec[m Update english.html
+[33m279b5bc4[m Update go.html
+[33m1a0a3b87[m Update math.html
+[33ma37b115d[m Update search.html
+[33m923492c6[m Update animation.js
+[33mc7e0a226[m Update animation.css
+[33mc46c6cc4[m Update play.html
+[33m279275e1[m Update index.html
+[33mbde8c306[m Create animation.css
+[33m5b626703[m Create animation.js
+[33m5e88dbee[m Fixed Search Page #70
+[33m00762631[m fixed search page
+[33m92ab2735[m Update package-lock.json
+[33m5e035826[m Merge branch 'interstellarnetwork:main' into main
+[33ma660d313[m Fix Exploits Page
+[33m8bcc57cd[m Add lazy loading to games page
+[33mc0d5dfbe[m Add lazy loading
+[33mf2618194[m Added Lazy Loading
+[33m01343c2d[m Cleaned up the app css on hover
+[33m12c4fd20[m Add a tranistion to the navbar selected item
+[33m08e69638[m Update play.html
+[33m573ae50f[m Flappy Royal Icon
+[33m31026d03[m Added Flappy royal
+[33m3eb26d33[m CSS Fix #67
+[33mc58ed276[m fixed the css not being there for some reason
+[33md15a691f[m Navbar Fixs + Updated Font #66
+[33m6be385ff[m navbar fixes + font change to inter
+[33mf3b2ef90[m Merge pull request #65 from joetheshmoe/patch-1
+[33me3025156[m better english css
+[33m69d39025[m blurred nav bar + fixed spacing
+[33mfa23407e[m Merge branch 'interstellarnetwork:main' into main
+[33mb5f39444[m Merge pull request #60 from JoshMann15/main
+[33mc734a739[m Delete README.md
+[33m98d2c076[m Merge pull request #62 from joetheshmoe/main
+[33me7024766[m Update play.html
+[33m0abf8619[m Update themecontrol.js
+[33mf69b9557[m Update apps.html
+[33mc0ef13ea[m Update english.html
+[33m549e3d8b[m Update math.html
+[33m166ab561[m Update search.html
+[33m4a471833[m Update play.html
+[33m7ffdb4d2[m Update index.html
+[33mb7f5d5c2[m Create themecontrol.js
+[33mbfbb5365[m Update play.html
+[33m72ec6c83[m Update themes.js
+[33m9703ca51[m Update themes.js
+[33m941cd18b[m Update themes.js
+[33m39606984[m Update themes.js
+[33m58b334f7[m Merge branch 'interstellarnetwork:main' into main
+[33m1be0d3cb[m more games W bubbo fr
+[33mcc9bc544[m Merge pull request #61 from joetheshmoe/main
+[33mf63b3207[m Update play.html
+[33med31ad98[m Merge branch 'interstellarnetwork:main' into main
+[33mbcd59700[m Merge branch 'interstellarnetwork:main' into main
+[33m0f66c46a[m Added Cluster Rush
+[33mdd04ef57[m W Searchbar Update
+[33mf144efc4[m Merge branch 'interstellarnetwork:main' into main
+[33m9f289e34[m Update search.html
+[33mbf09c27c[m Update search.html
+[33m4437962a[m Update search.html
+[33m094d381e[m Update search.html
+[33m941cd979[m Update search.html
+[33mc270471b[m Update search.html
+[33m9ef104cc[m Update search.html
+[33m52dc9d03[m Update search.html
+[33m0d64369b[m Merge pull request #58 from JoshMann15/main
+[33m41a2ca40[m Update math.html
+[33mc5a8bffd[m Added cheats to Navbar And Added Kahoot Cheat
+[33ma849653f[m Added Learn to Fly's & UNFAIR MARIO
+[33m34c32815[m fixed cookies popup
+[33m91ac038f[m Delete public/play directory
+[33mcecd8018[m fixed search bar
+[33m57b6ab50[m nav bar fix + added monkey mart
+[33m9b31576b[m nav bar fix + added monkey mart
+[33meae7ba82[m updated nav bar on every page.
+[33me7fbef42[m fixed nav bar
+[33m6f21a712[m fixed widgetbot
+[33m73155a3f[m Merge pull request #57 from JoshMann15/main
+[33m05c9f515[m Merge branch 'interstellarnetwork:main' into main
+[33m651978ef[m Added Drift Hunters
+[33m4e76d647[m W
+[33m5d5e636c[m Merge pull request #55 from interstellarnetwork/grammatical-errors
+[33m89497732[m Merge branch 'main' of https://github.com/JoshMann15/Interstellar
+[33m9f85584f[m Added Games + Updated Logos
+[33ma0516dc4[m oops
+[33maf203f56[m wooo readme.md update
+[33m055e9c77[m Update README.md
+[33m39ad7f2e[m Update README.md
+[33m70dd8c51[m Adding Replit Deploying Intructions, for the skids.
+[33m5769e491[m Update play.html
+[33m8de92e0f[m Update play.html
+[33m514203f2[m Update play.html
+[33mf2a89c8e[m Merge pull request #53 from JoshMann15/main
+[33ma01026bd[m Merge branch 'interstellarnetwork:main' into main
+[33mfa954171[m Add files via upload
+[33m1f4b2525[m Added supply chain idle for Xtreme
+[33mf7f6dcb5[m Merge branch 'main' of https://github.com/interstellarnetwork/Interstellar
+[33m3a281404[m fixed nav bar, oops!
+[33m8fe7bfc3[m fixed deploying :)
+[33m173f3845[m update
+[33m08888592[m Added Supply Chain Idle for Xtreme
+[33ma776a227[m Update play.html
+[33m67a08806[m Merge branch 'interstellarnetwork:main' into main
+[33md7606460[m Merge pull request #50 from joetheshmoe/main
+[33m118cce15[m Update play.html
+[33m22531525[m Add files via upload
+[33ma4ce4567[m Update play.html
+[33md38065c7[m Update README.md
+[33m1613ef30[m Merge pull request #47 from joetheshmoe/patch-2
+[33mbfc3888f[m Merge pull request #48 from JoshMann15/main
+[33ma3539dfe[m removed jacksmith
+[33m0906ec51[m Merge branch 'main' of https://github.com/JoshMann15/Interstellar
+[33mfcc3b559[m Added 60 second burger run + updated Jacksmith
+[33md12989d4[m Merge branch 'interstellarnetwork:main' into main
+[33mbdd7f166[m Added Jacksmith Game
+[33m0ed54786[m Update play.html
+[33m874fffae[m Added Tony Hawk's Pro Skater 2,3 & 4 #44
+[33md1268239[m Merge pull request #45 from interstellarnetwork/the-last-grammatical-error
+[33me4ac5de3[m made readme.md completely grammatically correct
+[33m3279763e[m Added Tony Hawk's Pro Skater 2,3 & 4
+[33m99afe558[m added real stumble guys
+[33mdc95dc02[m Merge pull request #43 from Piplup7575/main
+[33mf248b407[m "Grammatical Erorr" STFU #42
+[33m66f18684[m tanuki
+[33m8c78c7a5[m fixed bakeria
+[33m317ca4ee[m added papa games :)
+[33m336dac3f[m another grammatical error
+[33mc8988550[m Merge pull request #41 from joetheshmoe/patch-1
+[33m1aa9cb88[m Update apps.html
+[33m01db050c[m Update README.md
+[33md4d0b97a[m fixed roblox
+[33m226b5d40[m Merge pull request #39 from joetheshmoe/main
+[33m7c6b92b5[m Update apps.html
+[33mb8e450d3[m Update apps.html
+[33m882e4a2c[m Update math.html
+[33ma5e0daa8[m fixed basket bros
+[33m5db2ca2e[m Update math.html
+[33m4a32de5d[m Update apps.html
+[33me414580f[m Update apps.html
+[33m17a9711a[m Update apps.html
+[33me144e72c[m Update index.html
+[33m331bb883[m make deploying even easier lmao
+[33m3b21c7d0[m home fix
+[33mbaba15ba[m Merge pull request #38 from interstellarnetwork/grammarlmaoxd
+[33mfcb48819[m minor grammatical error
+[33mbcd8f2a7[m added roblox now stfu
+[33ma45b75f1[m fixed border
+[33m1aea8136[m bug fixes and roblox test
+[33md2fc2fc4[m bug fixes and new games
+[33m5781c80f[m added more games
+[33m60269e68[m bug fixes and added some games
+[33ma58f36b1[m fixed search page
+[33ma1cf758f[m fixed proxy pae + settings
+[33mc61e6e95[m Update README.md
+[33m24481921[m changed home page particles
+[33mccf45167[m fixed games page
+[33m3b40ea44[m fixed games page
+[33m723ebe2d[m added 1
+[33m7c4cfc46[m added 1
+[33m1974f0ee[m Merge pull request #37 from joetheshmoe/main
+[33m773a0325[m fixed games page
+[33m0bbb562a[m removed bootstrap
+[33m586b162b[m fixed games page?
+[33md4a8e32b[m Update math.html
+[33mc6a8264f[m Update apps.html
+[33m8805f268[m fixed games page
+[33m4074930a[m fixed mc
+[33m537dbf91[m Update widgetbot.html
+[33mef92a46d[m Update settings.html
+[33mb36bef90[m Update play.html
+[33m110008ac[m Update index.html
+[33m13a38b5c[m Update math.html
+[33m233e2e61[m Update index.html
+[33m0f586385[m Update nav.css
+[33mb39ca3b6[m Update README.md
+[33maf9e21bf[m Update README.md
+[33mfbfc8f10[m fixed doom 2 and favicon on some pages
+[33mdd6a71f3[m removed now.gg games (STOP ASKING) fixed settings page
+[33maf6af1fc[m removed roblox and fixed games page and proxy page
+[33m7c399c04[m added doom 1 & 2
+[33m27b815ce[m fixed settings and particles
+[33m0a43d46a[m fixed settings.js
+[33mc6609372[m Merge pull request #36 from joetheshmoe/main
+[33m46fcc96f[m Update settings.html
+[33mcefea8e9[m Merge pull request #35 from joetheshmoe/patch-2
+[33m2554c61b[m Update settings.html
+[33m2a5b275e[m Fixed Particles #34
+[33m76a80b92[m Update settings.html
+[33m291dac6b[m added pokemon light platinum and fnf vs snorlx
+[33m33969c35[m fixed settings page
+[33me710bae1[m updated google tabs and added particles
+[33mfe7b0aa5[m Removed Google Tabs. Added Interstellar Tabs (Test.)
+[33m330195ab[m added particle clicker
+[33mf5909579[m Merge pull request #32 from joetheshmoe/main
+[33m49327a84[m Update render.yaml
+[33mff734204[m Update render.yaml
+[33mb8439bc8[m Update render.yaml
+[33m10a0e2bc[m Update render.yaml
+[33mbd5253db[m Update render.yaml
+[33me7ab9661[m Create render.yaml
+[33m7e7fb873[m added roblox patched screen
+[33m774bf7e8[m added some games
+[33mfb83c17d[m Update index.html
+[33m947754bb[m Update index.html
+[33mbef3e3fc[m removed widgetbot
+[33m5dc0f34e[m Update galaxy.js
+[33ma8ce0873[m Update settings.html
+[33m7a789843[m Update settings.html
+[33m55d32069[m Update galaxy.js
+[33m43fd25e0[m Update settings.html
+[33m78f78144[m Update galaxy.js
+[33mb6c5aaaf[m Update settings.html
+[33m71faafab[m Update settings.html
+[33mf293d62c[m fixed cookie consent popup
+[33mc2bd5ac5[m Update README.md
+[33m46ef3b33[m Update play.html
+[33m82b2c815[m Update README.md
+[33m8e2e5fb8[m Update README.md
+[33mcf2bbc68[m Update README.md
+[33mff358a59[m Update README.md
+[33meebc041c[m discord.gg/gointerstellar
+[33md5a95a30[m added new now.gg method
+[33m2ab7fe57[m added firefox vm
+[33m4481bd2d[m added Minesraft2's hacks
+[33mc77565f9[m Merge pull request #29 from interstellarnetwork/revert-28-main
+[33m7cb360a6[m Revert "makes address bar not look ugly"
+[33m6323569e[m Merge pull request #28 from juniorbutyeah/main
+[33m98673c74[m Update it to work with the new directories
+[33mc9607767[m Merge branch 'main' of https://github.com/juniorbutyeah/interstellar-1
+[33m9024c88e[m maybe work
+[33mb1ea6316[m Merge branch 'interstellarnetwork:main' into main
+[33m39e013dd[m makes the address bar not look ugly
+[33m8c37900d[m Merge pull request #27 from juniorbutyeah/main
+[33m581db3ef[m e
+[33m0514bf6c[m Merge branch 'main' of https://github.com/interstellarnetwork/interstellar
+[33md35d2e9d[m added fnf lofi mod
+[33m7924cb82[m fixed roblox server 1
+[33mb5e5f404[m added roblox servers
+[33m16bad791[m fixed roblox
+[33mab38ca4a[m edited description
+[33m8c94b656[m fixed description
+[33m6aaa2b1c[m added flix hq
+[33m64783379[m Create popup.js
+[33mda5e2f0a[m Made the searchbar actually work lol
+[33m3f8839f3[m Merge pull request #26 from joetheshmoe/main
+[33m41cb6d1e[m Update go.html
+[33m04485fa3[m Update go.html
+[33me1d2ee9c[m Update go.html
+[33m2e0731b6[m Add files via upload
+[33mb1d2faa2[m Update go.html
+[33m9b23144c[m addes stumble guys
+[33m9b5d66f5[m bubbo cant spell
+[33mfb244958[m added a loading screen + finished changelog
+[33m945b8cff[m added subway surfers
+[33mb8fbf42c[m added subway surfers
+[33m24082215[m added subway surfers
+[33m57b915bf[m added subway surfers
+[33mdaa1ebca[m added subway surfers
+[33mad0f67b4[m added ads
+[33m5e3c6536[m fixed chess.com
+[33m75802b3f[m Add files via upload
+[33m8467b7d1[m Update go.html
+[33me38af9a8[m Update index.js
+[33m8133b5e9[m fixed the proxy viewer
+[33mc2048787[m Merge pull request #25 from joetheshmoe/main
+[33ma1f80921[m Update search.html
+[33m91452b07[m Update search.html
+[33m3f19039b[m Update index.js
+[33m44234a33[m Update go.js
+[33meb0aa581[m Update widgetbot.html
+[33mc9b954d7[m Create proxy-viewer.html
+[33m6175aeea[m Update widgetbot.html
+[33md5d9b861[m Update widgetbot.html
+[33m9567c183[m Update go.js
+[33m8b825150[m Update go.js
+[33m583d3588[m Update go.js
+[33m1c6593cc[m Update widgetbot.html
+[33m726d63fc[m Update go.js
+[33m157479c3[m Update widgetbot.html
+[33m2a76eb8b[m Update widgetbot.html
+[33mc17b921a[m Update widgetbot.html
+[33m9b1ed808[m Update go.js
+[33mceca1885[m Merge pull request #24 from joetheshmoe/patch-1
+[33m7966d0e7[m fixes widgetbot redirect on apps page
+[33m6d5a87c8[m Merge pull request #23 from joetheshmoe/main
+[33m2bcb4c9b[m Update widgetbot.html
+[33m0675b211[m Update settings.html
+[33ma88b2c8c[m Update search.html
+[33m2faef1f4[m Update play.html
+[33ma530ddd9[m Update math.html
+[33m534e738f[m Create widgetbot.html
+[33m20cc4122[m Merge pull request #21 from juniorbutyeah/main
+[33m341fa03a[m Merge pull request #22 from Genarcy/main
+[33m1cdb93a2[m Update changelog.html
+[33ma5022165[m this might work
+[33m29489efd[m Merge pull request #20 from interstellarnetwork/juniorbutyeah-patch-1
+[33mf02fc696[m Update main.css
+[33mee558634[m Merge pull request #19 from interstellarnetwork/juniorbutyeah-patch-1
+[33mc5df1acb[m fix setttings color weird thingy
+[33me60c39d6[m Merge pull request #18 from juniorbutyeah/main
+[33mb2297bd3[m Update README.md
+[33mbccdc0e2[m wokr pls
+[33m137fb38a[m first commit
+[33m36fecb9a[m yup
+[33mfc1bfe6a[m Merge branch 'main' of https://github.com/interstellarnetwork/interstellar
+[33m03d746ba[m Merge pull request #17 from interstellarnetwork/revert-16-main
+[33m34f7357e[m Revert "made dropdown menu on settings page"
+[33m7bb180c4[m Merge branch 'main' of https://github.com/interstellarnetwork/interstellar
+[33me1ffa433[m Dropdown Menu #16
+[33m51d518d5[m made dropdown menu on settings page
+[33m140c296a[m Merge branch 'main' of https://github.com/interstellarnetwork/interstellar
+[33m2f6688c9[m First commit
+[33m65219ed5[m fixed changelog page ty orca <3
+[33md7f2d716[m fixed changelog page
+[33me988a527[m Fixed Changelog Spacing #14
+[33m7b12efeb[m UR MOM
+[33m42f7ff47[m Fixed Changelog Spacing #12
+[33mc3f86ba3[m HAjsahs
+[33m21d673f2[m adding changelog
+[33m669e3244[m fixed readme
+[33mc5bc2679[m Update README.md
+[33m87054c8b[m Update README.md
+[33m21cc323f[m fixed images
+[33m3e858f65[m exploits page test
+[33mfaf0a643[m fixed search page
+[33mc88f2812[m fixed bitlife
+[33m91ef936b[m fixed games page
+[33m34884c3d[m added web retro
+[33m7198f2af[m updated games page
+[33m2f6be5b8[m fixed games page
+[33m99729abf[m fixed ad cap
+[33mecbb9f1d[m test
+[33md5f75aed[m fixed games page
+[33ma0f50a19[m fixed searchbar css
+[33m94294297[m css fixes
+[33ma50c94fa[m updated the search bar
+[33m7e5f4333[m fixed games page
+[33m959f6d40[m fixed games page
+[33mb8aab212[m added adventure capitalist
+[33m907eec0d[m fixed ad cap
+[33m89f36e46[m moved adcap
+[33m26cace81[m fixed ad cap
+[33m0bce2772[m fixed css + adcap
+[33mccbdcb56[m moved adcap
+[33m99e4c281[m moved adcap
+[33me06108df[m moved ad cap
+[33m34098f2a[m added ads
+[33m1d507d78[m moved retro bowl and stickman hook
+[33mec371983[m fixed google tabs
+[33m1ba67119[m addec chess.com
+[33mac98e3af[m added idle breakout back
+[33mf4261207[m Added Agar.io & OvO #9
+[33m67ced343[m add agar.io
+[33mbf99c6c3[m add ovo
+[33mcb1eb790[m fixed proxies
+[33m82419426[m fixed proxy
+[33mb6afa939[m fixed background colors
+[33m20027b1b[m fixed background color
+[33m869cb71c[m fixed some pages
+[33m9f5fb77a[m fixed proxies page
+[33m6e5dc6c1[m final fix to gtabs
+[33m1ac2891c[m fixed google tabs back to home
+[33m5d84b0d5[m test
+[33m2f158f88[m added a way back to the home page
+[33mb77feeb5[m fixed google tabs + added a way back to the home page
+[33m019c3bcc[m added gtabs
+[33m9033e0d3[m testing gtabs
+[33m6819c34b[m added gtabs (testing)
+[33m88adde05[m added ng space company
+[33mf4efbd7d[m fixed idle breakout
+[33m4a6c2f1d[m added ace attorney
+[33m5ef4f541[m added slope
+[33m835305f3[m added apex legends and sugar sugar
+[33mb4fc5f3f[m added credits for echo
+[33m94a67f18[m fixed eaglercraft
+[33m2c54ca31[m added acap
+[33m16b011d8[m fixed games page
+[33m94c39c3a[m fixed games page
+[33m17c40713[m fixed home and games page
+[33mb4efd952[m fixed stickman hook
+[33mf0b1fdc6[m added stickman hook
+[33ma57f7efd[m removed patched now.gg games (kinda)
+[33mce0e7760[m added precision client
+[33m6bed971c[m fixed idle breakout
+[33m9259c79c[m removed gba emulator locally
+[33m15dc2da7[m Update README.md
+[33m48d33b1c[m removed gba roms
+[33m35aaebc0[m added gba roms
+[33me4bbbe1f[m added gba roms
+[33m468af7c3[m added gba roms
+[33m60f85e47[m added gba roms
+[33m7a82f1b6[m added gba roms
+[33m09d01074[m added gba roms
+[33m9aee8644[m added gba roms
+[33mbd48d82c[m added gba roms
+[33m83a5368b[m added gba roms
+[33mf7d5f64d[m added gba roms + pokemon heart gold ds
+[33meb20ed21[m added gba roms + advance wars 2
+[33m922de588[m added gba roms + advance wars 2
+[33m0714d18f[m added gba roms + advance wars 2
+[33m3eabd9ef[m added gba roms + advance wars 2
+[33me8296c1f[m added gba roms + advance wars 2
+[33m72e2dbc7[m added gba roms + advance wars 2
+[33mf33a7da9[m added gba roms + advance wars 2
+[33mb1667c44[m added gba roms + advance wars 2
+[33mf5f37ee3[m added gba roms + advance wars 2
+[33me5055b86[m added idle breakout
+[33m0ec2936e[m added tons of games
+[33m9c66d37b[m Added Diep.io #6
+[33m0cfca8ea[m v0.0.1
+[33md5847e74[m v0.0.1
+[33mdaf2d86a[m fixed diep
+[33m1a43740c[m ez
+[33m6229b455[m fixed games page
+[33m2c97847c[m added mx3m games
+[33m7291f487[m v0.0.1
+[33m5376ddfe[m Create arc-sw.js
+[33mb8792f09[m v0.0.2
+[33m3b8954d1[m v0.0.1
+[33mffce46ca[m v0.0.2
+[33mf05f767e[m v0.0.1
+[33md4ef12bc[m v0.0.1
+[33m103c9729[m v0.0.1
+[33m0b9a22fa[m v0.0.1
+[33m51da739e[m v0.0.1
+[33m5957ddc2[m v0.0.1
+[33m9800dc2d[m v0.0.1
+[33m74f8cb66[m v0.0.1
+[33m710cbd7e[m v0.0.1
+[33ma0c6168b[m v0.0.1
+[33m64eee243[m v0.0.1
+[33mf30c4199[m v0.0.1
+[33mc962b738[m v0.0.1
+[33m0d8d5da2[m v0.0.1
+[33mf19c4abf[m v0.0.1
+[33md6e82a23[m v0.0.1
+[33m2a1336d9[m v0.0.1
+[33m664876f3[m v0.0.1
+[33ma50a27d2[m v0.0.1
+[33m10705239[m v0.0.1
+[33m9b016ead[m v0.0.1
+[33m6d3e8a64[m v0.0.1
+[33ma8243ea9[m v0.0.1
+[33m9a80cc25[m v0.0.1
+[33m770c5014[m v0.0.1
+[33m1469cc29[m v0.0.1
+[33m3bebd75d[m v0.0.1
+[33m1c16704f[m v0.0.1
+[33mb6e25e7f[m v0.0.1
+[33mf5280ba8[m v0.0.1
+[33m581cd1b2[m v0.0.1
+[33m6a9fa29b[m v0.0.1
+[33m4aef72b7[m v0.0.1
+[33mb136312f[m v0.0.1
+[33m1eb11de9[m v0.0.1
+[33mbe6d63da[m v0.0.1
+[33m217bf0d8[m v0.0.1
+[33ma4e9c3b1[m v0.0.1
+[33ma1c887f4[m v0.0.1
+[33m08287730[m v0.0.1
+[33m986fd805[m v0.0.1
+[33mc7ea2ab6[m v0.0.1
+[33m5e15f88f[m v0.0.1
+[33me816cce6[m v0.0.1
+[33mc434f697[m v0.0.1
+[33me063ac66[m v0.0.1
+[33me9f0717f[m v0.0.1
+[33m28c6df0f[m v0.0.1
+[33me19c6725[m v0.0.1
+[33m54d191ec[m v0.0.1
+[33m505bfa3a[m Added Search Bar #4
+[33mb13243e1[m s
+[33m1d317ab2[m v0.0.1
+[33m4d06ea8d[m v0.0.1
+[33m9ba8dfea[m v0.0.1
+[33mfda60922[m v0.0.1
+[33mdfd2c830[m v0.0.1
+[33mfd0d944a[m v0.0.1
+[33m2ef4fab4[m v0.0.1
+[33m3e8a456d[m v0.0.1
+[33m25d1b666[m adding random games button #3
+[33m885df77b[m d
+[33mfaf54a1d[m v0.0.1
+[33mc0f9563f[m v0.0.1
+[33med2a3bd7[m v0.0.1
+[33m0791bd56[m v0.0.1
+[33ma4cbf75b[m v0.0.1
+[33m001ecd07[m v0.0.1
+[33m1c96f921[m v0.0.1
+[33mba1bfc12[m v0.0.1
+[33md9cd8706[m v0.0.1
+[33m5e0b19e6[m v0.0.1
+[33mb6248532[m v0.0.1
+[33m23518d63[m v0.0.1
+[33m782cdf12[m v0.0.1
+[33m237a4544[m v0.0.1
+[33mcc8ce104[m v0.0.1
+[33mf184823c[m v0.0.1
+[33mc7a00337[m v0.0.1
+[33maa50e2f7[m v0.0.1
+[33mb7c662ba[m v0.0.1
+[33me53b2979[m v0.0.1
+[33mdba2394f[m v0.0.1
+[33mdbafe047[m v0.0.1
+[33m466d98cf[m v0.0.1
+[33m8325e333[m v0.0.1
+[33m49bf37ae[m v0.0.1
+[33mbd5ae5ee[m v0.0.1
+[33mfcee5f03[m v0.0.1
+[33m51565928[m v0.0.1
+[33ma721846f[m v0.0.1
+[33m8fab7150[m v0.0.1
+[33m0b1093fe[m added games page
+[33m48314b2c[m fixed home page
+[33mf535fcf7[m Update README.md
+[33m5c5f306e[m fixed uv
+[33mb07fa4e9[m added sponsor
+[33m97292fab[m added happy wheels #1
+[33m6475cd91[m added happy wheels
+[33md63f96e5[m added ultraviolet
+[33mf4eead56[m adding uv
+[33m1f950fd9[m Create Dockerfile
+[33mc647038b[m Create .gitignore
+[33m56d1e598[m Create .env
+[33m0bdeed52[m added abyss credits
+[33m2e601052[m added replit config
+[33m8cec2c00[m adding uv
+[33m759fd3d8[m Create index.js
+[33me8ff9680[m added package.json
+[33mf04668b8[m Update README.md
+[33m95c43e9a[m added cookie consent css
+[33m5bd7f823[m added cookie consent css
+[33mf670c22f[m Update README.md
+[33m3130dc85[m added readme
+[33m4cd25e96[m added js and css
+[33md7edb0e9[m added cloaker
+[33m7de750dd[m added the home page
+[33m3a27645d[m css
+[33m35c77ba1[m added branding images
+[33m853eebac[m added branding images
+[33mfe0b9c64[m Delete placeholder
+[33me9408bba[m Change license so bub doesn't get sued
+[33me0a9bfc8[m Create placeholder
+[33md94220f6[m Create placeholder
+[33m19a6ec84[m Initial commit
